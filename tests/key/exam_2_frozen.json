@@ -1,0 +1,33 @@
+{
+ "frozen": "2026-12-13T13:42",
+ "model": "gemma4:12b",
+ "model_digest": "6114515d63c17436a7c0417d82820ac65ad643e2806c5a3c89cb62846436ed0b",
+ "ollama": "0.40.22",
+ "pymupdf": "2.2",
+ "before_the_exam": "practice 138 of 159, round 2 69 of 73, rehearsal 117 of 118, 0 wrong. First use on new makers: 82 of 118, 0 wrong.",
+ "exam_files": {
+  "kamaya_rmc.pdf": "fad4cd305567f293add5a5a0077739c9625bf5475b85334612ebba1d11989e07",
+  "nic_nrcp.pdf": "d17b5eb1093cae326bc47237ad88a3439bbdf80726338cb0ce47b06682ec60cd",
+  "stackpole_ravf.pdf": "c5e8a37ca004000d467250ae864569a1264ce7e090ded45f5013ad05a0c4567b",
+  "stackpole_rcm-rmcp.pdf": "88f696c52f4dff6f8d7c7eed2d47f8b74f827af398e0c8595c007be7ad0a6f5a",
+  "tai_cn.pdf": "da18316b82bee7f448d91f2e9b4c836d449bf48908310467f2697587f39fb772",
+  "tai_rm.pdf": "745e4b51941e9348c24f94e279754fd8889cde227b1bded7963ea5bcfe06a9fb"
+ },
+ "sha256": {
+  "describer/__init__.py": "db694dc9c78d4663221954880ef5243c393d30a810da89a8ca0c2db78241e4db",
+  "describer/ai.py": "8059d42e2698a9c0e498d767f63709d97a318b194eef1c105243c08589a97f9d",
+  "describer/export.py": "51b68d3b4702a90ee230f472e7e325e1e7692919b7aa0af6f23116460433064f",
+  "describer/fields.py": "4e8653d690cb1737fa670a6a9eace64256dc5ee5ef68458c6898f679eaec7c79",
+  "describer/general.py": "3e0c228063dfaf0cf358f3687d0e3e05495c74962104f3751324cec6a8c86102",
+  "describer/layout_vishay.py": "edf795bf01bc974996a56f5b854d9b798978168b005bc1639b31f6917dfc053e",
+  "describer/layout_yageo.py": "6312f35285cd815698c16f9891616d4c14f9baabf759e0a2cbccbccc9ac4a54f",
+  "describer/library.py": "6719e3506c40b308d24313b4f0bfb30485e30b9c9b777a171630f65aaec83255",
+  "describer/model.py": "87a73084a6f07855cea11f07523da8b0f237b4195af617e7f0c21e2b42cb1fe3",
+  "describer/ordering.py": "02c6c8a422adf9cbd6c8a8536daf92a2bbdffc799d6c8f578f0d0cf26e0e2fff",
+  "describer/pdf.py": "5751c5fcef7e42e31db77cc2626b1c5806880595aae56af24ddf0a855f6e8151",
+  "describer/resistor.py": "a581b234886b4fb2871027c4df3e8a1a0beade923ac4d1457b39f15a53238265",
+  "describer/tables.py": "236eba21786cf13385f2f28feba3cff3db14fc9f73e0aca76fff0a05e1577b46",
+  "describer/units.py": "7d3814987a25ee8812d4443b8289b8dbe77975fe7d8fee0137a7d5bc3ae4b19e",
+  "tests/score.py": "7bfca51844be9319bd3ca39a3d6deec8048f7e86a715cb5138e4f0cbd127c68d"
+ }
+}

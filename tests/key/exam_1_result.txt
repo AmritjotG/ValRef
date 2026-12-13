@@ -1,0 +1,97 @@
+
+CTS 742C083103JP  (11 s)
+   RES [TYPE?] [RESISTANCE?] [TOLERANCE?] [VOLTAGE?] [POWER?] [ARRAY?] [SIZE?]
+   FLAGGED type: got nothing, key FLM. No table row in this datasheet matches 742C083103JP. Is this the right datasheet?
+   FLAGGED resistance: got nothing, key 10k. No table row in this datasheet matches 742C083103JP. Is this the right datasheet?
+   FLAGGED tolerance: got nothing, key 5%. No table row in this datasheet matches 742C083103JP. Is this the right datasheet?
+   FLAGGED voltage: got nothing, key 50V. No table row in this datasheet matches 742C083103JP. Is this the right datasheet?
+   FLAGGED power: got nothing, key 1/16W. No table row in this datasheet matches 742C083103JP. Is this the right datasheet?
+   FLAGGED array: got nothing, key A-4. No table row in this datasheet matches 742C083103JP. Is this the right datasheet?
+   FLAGGED size: got nothing, key 3216. No table row in this datasheet matches 742C083103JP. Is this the right datasheet?
+
+CTS 741X0831001FP  (4 s)
+   RES [TYPE?] [RESISTANCE?] [TOLERANCE?] [VOLTAGE?] [POWER?] [ARRAY?] [SIZE?]
+   FLAGGED type: got nothing, key FLM. No table row in this datasheet matches 741X0831001FP. Is this the right datasheet?
+   FLAGGED resistance: got nothing, key 1k. No table row in this datasheet matches 741X0831001FP. Is this the right datasheet?
+   FLAGGED tolerance: got nothing, key 1%. No table row in this datasheet matches 741X0831001FP. Is this the right datasheet?
+   FLAGGED voltage: got nothing, key 25V. No table row in this datasheet matches 741X0831001FP. Is this the right datasheet?
+   FLAGGED power: got nothing, key 1/16W. No table row in this datasheet matches 741X0831001FP. Is this the right datasheet?
+   FLAGGED array: got nothing, key A-4. No table row in this datasheet matches 741X0831001FP. Is this the right datasheet?
+   FLAGGED size: got nothing, key SMT. No table row in this datasheet matches 741X0831001FP. Is this the right datasheet?
+
+CTS 744X083472JP  (4 s)
+   RES [TYPE?] [RESISTANCE?] [TOLERANCE?] [VOLTAGE?] [POWER?] [ARRAY?] [SIZE?]
+   FLAGGED type: got nothing, key FLM. No table row in this datasheet matches 744X083472JP. Is this the right datasheet?
+   FLAGGED resistance: got nothing, key 4k7. No table row in this datasheet matches 744X083472JP. Is this the right datasheet?
+   FLAGGED tolerance: got nothing, key 5%. No table row in this datasheet matches 744X083472JP. Is this the right datasheet?
+   FLAGGED voltage: got nothing, key 200V. No table row in this datasheet matches 744X083472JP. Is this the right datasheet?
+   FLAGGED power: got nothing, key 1/8W. No table row in this datasheet matches 744X083472JP. Is this the right datasheet?
+   FLAGGED array: got nothing, key A-4. No table row in this datasheet matches 744X083472JP. Is this the right datasheet?
+   FLAGGED size: got nothing, key SMT. No table row in this datasheet matches 744X083472JP. Is this the right datasheet?
+
+Samsung RC2012J103CS  (13 s)
+   RES [TYPE?] 10k 5% [VOLTAGE?] [POWER?] 2012
+   FLAGGED voltage: got nothing, key 150V. No voltage was found in this part's table rows.
+   FLAGGED power: got nothing, key 1/8W. No power was found in this part's table rows.
+
+Samsung RC6432F1002CS  (8 s)
+   RES [TYPE?] 10k 1% [VOLTAGE?] [POWER?] 6332
+   FLAGGED voltage: got nothing, key 200V. No voltage was found in this part's table rows.
+   FLAGGED power: got nothing, key 1W. No power was found in this part's table rows.
+
+Samsung RP104PJ103CS  (8 s)
+   RES [TYPE?] [RESISTANCE?] [TOLERANCE?] [VOLTAGE?] [POWER?] [ARRAY?] [SIZE?]
+   FLAGGED resistance: got nothing, key 10k. No table row in this datasheet matches RP104PJ103CS. Is this the right datasheet?
+   FLAGGED tolerance: got nothing, key 5%. No table row in this datasheet matches RP104PJ103CS. Is this the right datasheet?
+   FLAGGED voltage: got nothing, key 25V. No table row in this datasheet matches RP104PJ103CS. Is this the right datasheet?
+   FLAGGED array: got nothing, key A-4. No table row in this datasheet matches RP104PJ103CS. Is this the right datasheet?
+   FLAGGED size: got nothing, key SMT. No table row in this datasheet matches RP104PJ103CS. Is this the right datasheet?
+
+Viking CR-03FL7---10R  (15 s)
+   RES FLM [10R?] 1% [VOLTAGE?] [POWER?] 1608
+   FLAGGED resistance: got 10R, key 10R. "10R" in the part number is 10 Ω: R marks the decimal point. The datasheet text does not state this rule.
+   FLAGGED voltage: got nothing, key 75V. The datasheet lists more than one voltage for this part, and the part number does not choose.
+   FLAGGED power: got nothing, key 1/10W. The datasheet lists more than one power for this part, and the part number does not choose.
+
+Viking CR-03JL7----0R  (12 s)
+   RES FLM [RESISTANCE?] [TOLERANCE?] 75V [POWER?] 1608
+   FLAGGED resistance: got nothing, key 0R. The resistance code could not be picked out of the part number with certainty.
+   WRONG   voltage: got 75V, key flag. Table row "CR-03 (0603)", under "Max. / Operating / Voltage / 15V".
+
+Viking CR-12JL4---4K7  (13 s)
+   RES FLM 4k7 5% 250V 2W 6332
+   WRONG   power: got 2W, key 1W. Table row "CR-12 (2512)", under "Power Rating / at 70°C". Several ratings are listed. This one lines up with the part's resistance and tolerance.
+
+Viking AR03BTBX1001  (12 s)
+   RES FLM 1k 0.1% [VOLTAGE?] [POWER?] 1608
+   FLAGGED voltage: got nothing, key 75V. The datasheet lists more than one voltage for this part, and the part number does not choose.
+   FLAGGED power: got nothing, key 1/10W. The datasheet lists more than one power for this part, and the part number does not choose.
+
+Viking AR05DTC1002  (13 s)
+   RES FLM 10k 0.5% [VOLTAGE?] [POWER?] 2012
+   FLAGGED voltage: got nothing, key 100V. The datasheet lists more than one voltage for this part, and the part number does not choose.
+   FLAGGED power: got nothing, key 1/10W. The datasheet lists more than one power for this part, and the part number does not choose.
+
+Viking AR12FTCT1000  (12 s)
+   RES FLM 100R 0.01% 150V 1/2W 6332
+   WRONG   tolerance: got 0.01%, key 1%. Letter "T" in the part number means ±0.01%.
+   WRONG   voltage: got 150V, key 200V. Table row "AR12 (2512)", under "Max. / Operating / Voltage".
+   WRONG   power: got 1/2W, key 1W. Table row "AR12 (2512)", under "Power / Rating / at 70°C".
+
+field                 correct  flagged    wrong
+type                        6        6        0
+resistance                  6        6        0
+tolerance                   6        4        1
+voltage                     1        9        2
+power                       0        9        2
+array                       0        4        0
+size                        8        4        0
+
+datasheet             correct  flagged    wrong
+cts_74x.pdf                 0       21        0
+samsung.pdf                 6       13        0
+viking_cr.pdf              10        4        2
+viking_ar.pdf              11        4        3
+
+74 fields: 27 correct, 42 flagged (4 the datasheet does not settle), 5 WRONG
+Filled correctly without help: 36.5%   Unneeded flags on fields that do not apply: 2

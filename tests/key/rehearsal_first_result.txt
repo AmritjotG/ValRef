@@ -1,0 +1,61 @@
+
+Panasonic ERJ3GEYJ102V  (12 s)
+   RES FLM 1k 5% 75V 1/10W [SIZE?]
+   FLAGGED size: got nothing, key 1608. The size code and the body dimensions could not be matched to one size.
+
+Panasonic ERJ2GEJ222X  (8 s)
+   RES FLM 2k2 5% 50V 1/10W [SIZE?]
+   FLAGGED size: got nothing, key 1005. The size code and the body dimensions could not be matched to one size.
+
+Panasonic ERJ1TYJ4R7U  (7 s)
+   RES FLM 4R7 5% 200V 1W [SIZE?]
+   FLAGGED size: got nothing, key 6332. The size code and the body dimensions could not be matched to one size.
+
+Panasonic ERJ6GEY0R00V  (11 s)
+   RES FLM 0R [SIZE?]
+   FLAGGED size: got nothing, key 2012. The size code and the body dimensions could not be matched to one size.
+
+Panasonic EXBV8V472JV  (9 s)
+   RES FLM 4k7 5% 50V 1/16W A-4 3216
+
+Panasonic EXB28V103JX  (11 s)
+   RES FLM 10k 5% 50V 1/16W A-4 SMT
+
+Panasonic EXB2HV220JV  (11 s)
+   RES FLM 22R 5% 25V [POWER?] A-8 SMT
+   FLAGGED power: got nothing, key 1/16W. No power was found in this part's table rows.
+
+Panasonic EXB34VR00JV  (11 s)
+   RES FLM 0R A-2 SMT
+
+Everohms CR0603F10K0P05Z  (12 s)
+   RES FLM 10k 1% [VOLTAGE?] 1/10W 1608
+   FLAGGED voltage: got nothing, key 75V. No voltage was found in this part's table rows.
+
+Everohms CR1206J4R70P05Z  (12 s)
+   RES FLM 4R7 5% [VOLTAGE?] 1/4W 3216
+   FLAGGED voltage: got nothing, key 200V. No voltage was found in this part's table rows.
+
+Everohms CR2512J10R0E04Z  (12 s)
+   RES FLM 10R 5% [VOLTAGE?] 1W 6332
+   FLAGGED voltage: got nothing, key 200V. No voltage was found in this part's table rows.
+
+Everohms CR0603JR100P05Z  (12 s)
+   RES FLM 0R1 5% [VOLTAGE?] 1/10W 1608
+
+field                 correct  flagged    wrong
+type                       12        0        0
+resistance                 12        0        0
+tolerance                  10        0        0
+voltage                     6        4        0
+power                       9        1        0
+size                        8        4        0
+array                       4        0        0
+
+datasheet             correct  flagged    wrong
+panasonic_erj.pdf          17        4        0
+panasonic_exb.pdf          24        1        0
+everohms_cr.pdf            20        4        0
+
+70 fields: 61 correct, 9 flagged (1 the datasheet does not settle), 0 WRONG
+Filled correctly without help: 87.1%   Unneeded flags on fields that do not apply: 0

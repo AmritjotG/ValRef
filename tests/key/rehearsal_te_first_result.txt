@@ -1,0 +1,66 @@
+
+TE Connectivity CRG0603F10K  (17 s)
+   RES FLM [10k?] [TOLERANCE?] [VOLTAGE?] [POWER?] 1608
+   FLAGGED resistance: got 10k, key 10k. "10K" in the part number is 10000 Ω: K marks the decimal point. The datasheet text does not state this rule.
+   FLAGGED tolerance: got nothing, key 1%. The datasheet text does not say what tolerance letter "F" means.
+   FLAGGED voltage: got nothing, key 75V. No voltage was found in this part's table rows.
+   FLAGGED power: got nothing, key 1/10W. No power was found in this part's table rows.
+
+TE Connectivity CRG1206F4K7  (7 s)
+   RES FLM [4k7?] [TOLERANCE?] [VOLTAGE?] [POWER?] 3216
+   FLAGGED resistance: got 4k7, key 4k7. "4K7" in the part number is 4700 Ω: K marks the decimal point. The datasheet text does not state this rule.
+   FLAGGED tolerance: got nothing, key 1%. The datasheet text does not say what tolerance letter "F" means.
+   FLAGGED voltage: got nothing, key 200V. No voltage was found in this part's table rows.
+   FLAGGED power: got nothing, key 1/4W. No power was found in this part's table rows.
+
+TE Connectivity CRG2010F100R  (8 s)
+   RES FLM 100R [TOLERANCE?] [VOLTAGE?] [POWER?] 5025
+   FLAGGED tolerance: got nothing, key 1%. The datasheet text does not say what tolerance letter "F" means.
+   FLAGGED voltage: got nothing, key 200V. No voltage was found in this part's table rows.
+   FLAGGED power: got nothing, key 3/4W. No power was found in this part's table rows.
+
+TE Connectivity CRG0402F1M0  (7 s)
+   RES FLM [1M?] [TOLERANCE?] [VOLTAGE?] [POWER?] 1005
+   FLAGGED resistance: got 1M, key 1M. "1M0" in the part number is 1e+06 Ω: M marks the decimal point. The datasheet text does not state this rule.
+   FLAGGED tolerance: got nothing, key 1%. The datasheet text does not say what tolerance letter "F" means.
+   FLAGGED voltage: got nothing, key 50V. No voltage was found in this part's table rows.
+   FLAGGED power: got nothing, key 1/16W. No power was found in this part's table rows.
+
+TE Connectivity CPF0603B10KE1  (8 s)
+   RES FLM 10k [TOLERANCE?] [VOLTAGE?] [POWER?] 1608
+   FLAGGED tolerance: got nothing, key 0.1%. The datasheet text does not say what tolerance letter "E" means.
+   FLAGGED voltage: got nothing, key 50V. No voltage was found in this part's table rows.
+   FLAGGED power: got nothing, key 1/16W. No power was found in this part's table rows.
+
+TE Connectivity CPF0805D4K99C  (7 s)
+   RES FLM 4k99 [TOLERANCE?] [VOLTAGE?] [POWER?] 2012
+   FLAGGED tolerance: got nothing, key 0.5%. The datasheet text does not say what tolerance letter "C" means.
+   FLAGGED voltage: got nothing, key 100V. No voltage was found in this part's table rows.
+   FLAGGED power: got nothing, key 1/10W. No power was found in this part's table rows.
+
+TE Connectivity CPF0402F49R9E  (7 s)
+   RES FLM 49R9 [TOLERANCE?] [VOLTAGE?] [POWER?] 1005
+   FLAGGED tolerance: got nothing, key 1%. The datasheet text does not say what tolerance letter "F" means.
+   FLAGGED voltage: got nothing, key 50V. No voltage was found in this part's table rows.
+   FLAGGED power: got nothing, key 1/16W. No power was found in this part's table rows.
+
+TE Connectivity CPF1206A100RD  (7 s)
+   RES FLM 100R [TOLERANCE?] [VOLTAGE?] [POWER?] 3216
+   FLAGGED tolerance: got nothing, key 0.05%. More than one letter in the part number could be the tolerance, and nothing settles which.
+   FLAGGED voltage: got nothing, key 150V. No voltage was found in this part's table rows.
+   FLAGGED power: got nothing, key 1/8W. No power was found in this part's table rows.
+
+field                 correct  flagged    wrong
+type                        8        0        0
+resistance                  5        3        0
+tolerance                   0        8        0
+voltage                     0        8        0
+power                       0        8        0
+size                        8        0        0
+
+datasheet             correct  flagged    wrong
+te_crg.pdf                  9       15        0
+te_cpf.pdf                 12       12        0
+
+48 fields: 21 correct, 27 flagged (0 the datasheet does not settle), 0 WRONG
+Filled correctly without help: 43.8%   Unneeded flags on fields that do not apply: 0

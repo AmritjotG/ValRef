@@ -1,0 +1,2111 @@
+{
+ "status": "Checked by the owner 2026-12-13",
+ "parts": [
+  {
+   "datasheet": "koa_rk73h.pdf",
+   "manufacturer": "KOA",
+   "part_number": "RK73H1JTTD1002F",
+   "fields": {
+    "type": {
+     "value": "FLM",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "thick film chip resistor"
+      }
+     ]
+    },
+    "resistance": {
+     "value": "10k",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "3 significant figures + 1 multiplier"
+      },
+      {
+       "page": 2,
+       "quote": "1.02kΩ - 1MΩ",
+       "row": "RK73H1J",
+       "col": "F±1%",
+       "note": "range that contains 10 kΩ"
+      }
+     ]
+    },
+    "tolerance": {
+     "value": "1%",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "F: ±1%"
+      }
+     ]
+    },
+    "voltage": {
+     "value": "75V",
+     "evidence": [
+      {
+       "page": 2,
+       "quote": "75V",
+       "row": "RK73H1J",
+       "col": "Maximum Working"
+      }
+     ]
+    },
+    "power": {
+     "value": "1/10W",
+     "evidence": [
+      {
+       "page": 2,
+       "quote": "0.1W",
+       "row": "RK73H1J",
+       "col": "Power Rating"
+      }
+     ],
+     "why": "RK73H1J has two ratings. 0.1W is the one beside 1.02kΩ and above."
+    },
+    "array": {
+     "expect": "absent"
+    },
+    "size": {
+     "value": "1608",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "(0603)",
+       "row": "1J",
+       "col": "Type*"
+      },
+      {
+       "page": 1,
+       "quote": "(1.6±0.2)",
+       "row": "1J",
+       "col": "L"
+      },
+      {
+       "page": 1,
+       "quote": "(0.8±0.1)",
+       "row": "1J",
+       "col": "W"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "datasheet": "koa_rk73h.pdf",
+   "manufacturer": "KOA",
+   "part_number": "RK73H1JTTD4700F",
+   "fields": {
+    "type": {
+     "value": "FLM",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "thick film chip resistor"
+      }
+     ]
+    },
+    "resistance": {
+     "value": "470R",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "3 significant figures + 1 multiplier"
+      },
+      {
+       "page": 2,
+       "quote": "10Ω - 1kΩ",
+       "row": "RK73H1J",
+       "col": "F±1%",
+       "note": "range that contains 470 Ω"
+      }
+     ]
+    },
+    "tolerance": {
+     "value": "1%",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "F: ±1%"
+      }
+     ]
+    },
+    "voltage": {
+     "value": "75V",
+     "evidence": [
+      {
+       "page": 2,
+       "quote": "75V",
+       "row": "RK73H1J",
+       "col": "Maximum Working"
+      }
+     ]
+    },
+    "power": {
+     "value": "1/8W",
+     "evidence": [
+      {
+       "page": 2,
+       "quote": "0.125W",
+       "row": "RK73H1J",
+       "col": "Power Rating"
+      }
+     ],
+     "why": "RK73H1J has two ratings. 0.125W is the one beside 1kΩ and below."
+    },
+    "array": {
+     "expect": "absent"
+    },
+    "size": {
+     "value": "1608",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "(0603)",
+       "row": "1J",
+       "col": "Type*"
+      },
+      {
+       "page": 1,
+       "quote": "(1.6±0.2)",
+       "row": "1J",
+       "col": "L"
+      },
+      {
+       "page": 1,
+       "quote": "(0.8±0.1)",
+       "row": "1J",
+       "col": "W"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "datasheet": "koa_rk73h.pdf",
+   "manufacturer": "KOA",
+   "part_number": "RK73HW3ATTE1R00F",
+   "fields": {
+    "type": {
+     "value": "FLM",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "thick film chip resistor"
+      }
+     ]
+    },
+    "resistance": {
+     "value": "1R",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "“R” indicates decimal on value <100Ω"
+      }
+     ]
+    },
+    "tolerance": {
+     "value": "1%",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "F: ±1%"
+      }
+     ]
+    },
+    "voltage": {
+     "value": "200V",
+     "evidence": [
+      {
+       "page": 2,
+       "quote": "200V",
+       "row": "RK73HW3A/3A",
+       "col": "Maximum Working"
+      }
+     ]
+    },
+    "power": {
+     "value": "1W",
+     "evidence": [
+      {
+       "page": 2,
+       "quote": "1.0W",
+       "row": "RK73HW3A/3A",
+       "col": "Power Rating"
+      }
+     ]
+    },
+    "array": {
+     "expect": "absent"
+    },
+    "size": {
+     "value": "6332",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "(2512)",
+       "row": "W3A/W3A2*1",
+       "col": "Type*"
+      },
+      {
+       "page": 1,
+       "quote": "(6.3±0.2)",
+       "row": "W3A/W3A2*1",
+       "col": "L"
+      },
+      {
+       "page": 1,
+       "quote": "(3.1±0.2)",
+       "row": "W3A/W3A2*1",
+       "col": "W"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "datasheet": "koa_cn.pdf",
+   "manufacturer": "KOA",
+   "part_number": "CN1J4TTD103J",
+   "fields": {
+    "type": {
+     "value": "FLM",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "Resistive Film"
+      }
+     ],
+     "why": "Only a label on the drawing says film."
+    },
+    "resistance": {
+     "value": "10k",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "2 significant figures + 1 multiplier for ±2 & ±5%"
+      }
+     ]
+    },
+    "tolerance": {
+     "value": "5%",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "J: ±5%"
+      }
+     ]
+    },
+    "voltage": {
+     "value": "50V",
+     "evidence": [
+      {
+       "page": 2,
+       "quote": "50V",
+       "row": "CN1J4",
+       "col": "Absolute Maximum"
+      }
+     ]
+    },
+    "power": {
+     "value": "1/16W",
+     "evidence": [
+      {
+       "page": 2,
+       "quote": "1/16W",
+       "row": "CN1J4",
+       "col": "Power Rating"
+      },
+      {
+       "page": 2,
+       "quote": "(Per Element)"
+      }
+     ]
+    },
+    "array": {
+     "value": "A-4",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "(0603x4)",
+       "row": "1J4"
+      }
+     ]
+    },
+    "size": {
+     "value": "3216",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "(3.2±0.2)",
+       "row": "1J4",
+       "col": "L"
+      },
+      {
+       "page": 1,
+       "quote": "(1.6±0.2)",
+       "row": "1J4",
+       "col": "W"
+      }
+     ],
+     "why": "Whole package, 3.2 x 1.6 mm."
+    }
+   }
+  },
+  {
+   "datasheet": "koa_cn.pdf",
+   "manufacturer": "KOA",
+   "part_number": "CN2B8TTE472G",
+   "fields": {
+    "type": {
+     "value": "FLM",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "Resistive Film"
+      }
+     ],
+     "why": "Only a label on the drawing says film."
+    },
+    "resistance": {
+     "value": "4k7",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "2 significant figures + 1 multiplier for ±2 & ±5%"
+      }
+     ]
+    },
+    "tolerance": {
+     "value": "2%",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "G:±2%"
+      }
+     ]
+    },
+    "voltage": {
+     "value": "200V",
+     "evidence": [
+      {
+       "page": 2,
+       "quote": "200V",
+       "row": "CN2B8",
+       "col": "Absolute Maximum"
+      }
+     ]
+    },
+    "power": {
+     "value": "1/8W",
+     "evidence": [
+      {
+       "page": 2,
+       "quote": "1/8W",
+       "row": "CN2B8",
+       "col": "Power Rating"
+      },
+      {
+       "page": 2,
+       "quote": "(Per Element)"
+      }
+     ]
+    },
+    "array": {
+     "value": "A-8",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "(1206x8)",
+       "row": "2B8"
+      }
+     ]
+    },
+    "size": {
+     "value": "SMT",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "(10.16±0.2)",
+       "row": "2B8",
+       "col": "L"
+      },
+      {
+       "page": 1,
+       "quote": "(3.2±0.2)",
+       "row": "2B8",
+       "col": "W"
+      }
+     ],
+     "why": "10.16 x 3.2 mm is not a standard chip size."
+    }
+   }
+  },
+  {
+   "datasheet": "koa_cn.pdf",
+   "manufacturer": "KOA",
+   "part_number": "CN1E2TTD220J",
+   "fields": {
+    "type": {
+     "value": "FLM",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "Resistive Film"
+      }
+     ],
+     "why": "Only a label on the drawing says film."
+    },
+    "resistance": {
+     "value": "22R",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "2 significant figures + 1 multiplier for ±2 & ±5%"
+      }
+     ]
+    },
+    "tolerance": {
+     "value": "5%",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "J: ±5%"
+      }
+     ]
+    },
+    "voltage": {
+     "value": "25V",
+     "evidence": [
+      {
+       "page": 2,
+       "quote": "25V",
+       "row": "CN1E2",
+       "col": "Absolute Maximum"
+      }
+     ]
+    },
+    "power": {
+     "value": "1/16W",
+     "evidence": [
+      {
+       "page": 2,
+       "quote": "1/16W",
+       "row": "CN1E2",
+       "col": "Power Rating"
+      },
+      {
+       "page": 2,
+       "quote": "(Per Element)"
+      }
+     ]
+    },
+    "array": {
+     "value": "A-2",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "(0402x2)",
+       "row": "1E2"
+      }
+     ]
+    },
+    "size": {
+     "value": "SMT",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "(1.0±0.1)",
+       "row": "1E2",
+       "col": "L"
+      },
+      {
+       "page": 1,
+       "quote": "(1.0±0.1)",
+       "row": "1E4",
+       "col": "W"
+      }
+     ],
+     "why": "1.0 x 1.0 mm is not a standard chip size."
+    }
+   }
+  },
+  {
+   "datasheet": "bourns_cr.pdf",
+   "manufacturer": "Bourns",
+   "part_number": "CR0603-FX-1002ELF",
+   "fields": {
+    "type": {
+     "value": "FLM",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "CR Series - Thick Film Chip Resistors"
+      }
+     ]
+    },
+    "resistance": {
+     "value": "10k",
+     "evidence": [
+      {
+       "page": 5,
+       "quote": "First three digits are significant, fourth digit represents number of zeros to follow"
+      }
+     ]
+    },
+    "tolerance": {
+     "value": "1%",
+     "evidence": [
+      {
+       "page": 5,
+       "quote": "F = ±1 %"
+      }
+     ]
+    },
+    "voltage": {
+     "value": "75V",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "75 V",
+       "row": "Max. Working",
+       "col": "CR0603"
+      }
+     ]
+    },
+    "power": {
+     "value": "1/10W",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "1/10 W",
+       "row": "Power Rating",
+       "col": "CR0603"
+      }
+     ]
+    },
+    "array": {
+     "expect": "absent"
+    },
+    "size": {
+     "value": "1608",
+     "evidence": [
+      {
+       "page": 5,
+       "quote": "0603 = 0603 size"
+      },
+      {
+       "page": 2,
+       "quote": "1.60 ± 0.10",
+       "row": "CR0603",
+       "col": "L"
+      },
+      {
+       "page": 2,
+       "quote": "0.80 ± 0.10",
+       "row": "CR0603",
+       "col": "W"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "datasheet": "bourns_cr.pdf",
+   "manufacturer": "Bourns",
+   "part_number": "CR1206-JW-472ELF",
+   "fields": {
+    "type": {
+     "value": "FLM",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "CR Series - Thick Film Chip Resistors"
+      }
+     ]
+    },
+    "resistance": {
+     "value": "4k7",
+     "evidence": [
+      {
+       "page": 5,
+       "quote": "First two digits are significant, third digit represents number of zeros to follow"
+      }
+     ]
+    },
+    "tolerance": {
+     "value": "5%",
+     "evidence": [
+      {
+       "page": 5,
+       "quote": "J = ±5 %"
+      }
+     ]
+    },
+    "voltage": {
+     "value": "200V",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "200 V",
+       "row": "Max. Working",
+       "col": "CR1206"
+      }
+     ]
+    },
+    "power": {
+     "value": "1/4W",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "1/4 W",
+       "row": "Power Rating",
+       "col": "CR1206"
+      }
+     ]
+    },
+    "array": {
+     "expect": "absent"
+    },
+    "size": {
+     "value": "3216",
+     "evidence": [
+      {
+       "page": 5,
+       "quote": "1206 = 1206 size"
+      },
+      {
+       "page": 2,
+       "quote": "3.10 ± 0.10",
+       "row": "CR1206",
+       "col": "L"
+      },
+      {
+       "page": 2,
+       "quote": "1.55 ± 0.10",
+       "row": "CR1206",
+       "col": "W"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "datasheet": "bourns_cr.pdf",
+   "manufacturer": "Bourns",
+   "part_number": "CR0805-J/-000ELF",
+   "fields": {
+    "type": {
+     "value": "FLM",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "CR Series - Thick Film Chip Resistors"
+      }
+     ]
+    },
+    "resistance": {
+     "value": "0R",
+     "evidence": [
+      {
+       "page": 5,
+       "quote": "000 = Jumper"
+      }
+     ]
+    },
+    "tolerance": {
+     "expect": "absent"
+    },
+    "voltage": {
+     "expect": "absent"
+    },
+    "power": {
+     "expect": "absent"
+    },
+    "array": {
+     "expect": "absent"
+    },
+    "size": {
+     "value": "2012",
+     "evidence": [
+      {
+       "page": 5,
+       "quote": "0805 = 0805 size"
+      },
+      {
+       "page": 2,
+       "quote": "2.00 ± 0.10",
+       "row": "CR0805",
+       "col": "L"
+      },
+      {
+       "page": 2,
+       "quote": "1.25 ± 0.10",
+       "row": "CR0805",
+       "col": "W"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "datasheet": "bourns_catcay.pdf",
+   "manufacturer": "Bourns",
+   "part_number": "CAY16-103J4LF",
+   "fields": {
+    "type": {
+     "value": null,
+     "expect": "flag",
+     "why": "The datasheet never says film, metal or wirewound.",
+     "evidence": []
+    },
+    "resistance": {
+     "value": "10k",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "First two digits are signifi-"
+      }
+     ]
+    },
+    "tolerance": {
+     "value": "5%",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "J = ±5 %"
+      }
+     ]
+    },
+    "voltage": {
+     "value": "50V",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "50 V (25 V for CAY16-J8)",
+       "row": "Max. Working Voltage"
+      }
+     ]
+    },
+    "power": {
+     "value": "1/16W",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "0.0625 W",
+       "row": "Power Rating Per Resistor"
+      }
+     ],
+     "why": "Per resistor. The 0.250 W line is for the package."
+    },
+    "array": {
+     "value": "A-4",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "4 = 4 Isolated Resistors"
+      }
+     ]
+    },
+    "size": {
+     "value": "3216",
+     "evidence": [
+      {
+       "page": 2,
+       "quote": "3.20 ± 0.20",
+       "row": "CAY16-F4, -J4",
+       "col": "B"
+      },
+      {
+       "page": 2,
+       "quote": "1.60 ± 0.20",
+       "row": "CAY16-F4, -J4",
+       "col": "D"
+      },
+      {
+       "page": 1,
+       "quote": "F4, J4 .... 1206 Package Size"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "datasheet": "bourns_catcay.pdf",
+   "manufacturer": "Bourns",
+   "part_number": "CAY16-472J8LF",
+   "fields": {
+    "type": {
+     "value": null,
+     "expect": "flag",
+     "why": "The datasheet never says film, metal or wirewound.",
+     "evidence": []
+    },
+    "resistance": {
+     "value": "4k7",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "First two digits are signifi-"
+      }
+     ]
+    },
+    "tolerance": {
+     "value": "5%",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "J = ±5 %"
+      }
+     ]
+    },
+    "voltage": {
+     "value": "25V",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "50 V (25 V for CAY16-J8)",
+       "row": "Max. Working Voltage"
+      }
+     ],
+     "why": "The exception in brackets applies to this part."
+    },
+    "power": {
+     "value": "1/16W",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "0.0625 W",
+       "row": "Power Rating Per Resistor"
+      }
+     ],
+     "why": "Per resistor. The 0.250 W line is for the package."
+    },
+    "array": {
+     "value": "A-8",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "8 = 8 Isolated Resistors"
+      }
+     ]
+    },
+    "size": {
+     "value": "SMT",
+     "evidence": [
+      {
+       "page": 2,
+       "quote": "3.80 ± 0.20",
+       "row": "CAY16-J8",
+       "col": "B"
+      },
+      {
+       "page": 2,
+       "quote": "1.60 ± 0.20",
+       "row": "CAY16-J8",
+       "col": "D"
+      },
+      {
+       "page": 1,
+       "quote": "1506 Package Size for CAY16"
+      }
+     ],
+     "why": "3.8 x 1.6 mm is not a standard chip size."
+    }
+   }
+  },
+  {
+   "datasheet": "bourns_catcay.pdf",
+   "manufacturer": "Bourns",
+   "part_number": "CAT16-1001F4LF",
+   "fields": {
+    "type": {
+     "value": null,
+     "expect": "flag",
+     "why": "The datasheet never says film, metal or wirewound.",
+     "evidence": []
+    },
+    "resistance": {
+     "value": "1k",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "First three digits are significant, fourth digit represents number of zeros to follow"
+      }
+     ]
+    },
+    "tolerance": {
+     "value": "1%",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "F = ±1 %"
+      }
+     ]
+    },
+    "voltage": {
+     "value": "50V",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "50 V (25 V for CAY16-J8)",
+       "row": "Max. Working Voltage"
+      }
+     ]
+    },
+    "power": {
+     "value": "1/16W",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "0.0625 W",
+       "row": "Power Rating Per Resistor"
+      }
+     ],
+     "why": "Per resistor. The 0.250 W line is for the package."
+    },
+    "array": {
+     "value": "A-4",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "4 = 4 Isolated Resistors"
+      }
+     ]
+    },
+    "size": {
+     "value": "3216",
+     "evidence": [
+      {
+       "page": 2,
+       "quote": "3.20 ± 0.20",
+       "row": "CAT16-F4",
+       "col": "B"
+      },
+      {
+       "page": 2,
+       "quote": "1.60 ± 0.20",
+       "row": "CAT16-F4",
+       "col": "D"
+      },
+      {
+       "page": 1,
+       "quote": "F4, J4 .... 1206 Package Size"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "datasheet": "rohm_mcr.pdf",
+   "manufacturer": "ROHM",
+   "part_number": "MCR03EZPFX1002",
+   "fields": {
+    "type": {
+     "value": "FLM",
+     "evidence": [
+      {
+       "page": 3,
+       "quote": "High reliability metal glazed thick film."
+      }
+     ]
+    },
+    "resistance": {
+     "value": "10k",
+     "evidence": [
+      {
+       "page": 5,
+       "quote": "Resistance code, 3 or 4 digits."
+      },
+      {
+       "page": 5,
+       "quote": "2204",
+       "note": "example: 2204 = 2.2MΩ"
+      }
+     ]
+    },
+    "tolerance": {
+     "value": "1%",
+     "evidence": [
+      {
+       "page": 5,
+       "quote": "F (±1%)"
+      }
+     ]
+    },
+    "voltage": {
+     "value": "50V",
+     "evidence": [
+      {
+       "page": 3,
+       "quote": "50",
+       "row": "△MCR03",
+       "col": "Limiting"
+      }
+     ]
+    },
+    "power": {
+     "value": "1/10W",
+     "evidence": [
+      {
+       "page": 3,
+       "quote": "0.1",
+       "row": "△MCR03",
+       "col": "Rated"
+      }
+     ]
+    },
+    "array": {
+     "expect": "absent"
+    },
+    "size": {
+     "value": "1608",
+     "evidence": [
+      {
+       "page": 5,
+       "quote": "(1608)",
+       "row": "03",
+       "col": "(mm)"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "datasheet": "rohm_mcr.pdf",
+   "manufacturer": "ROHM",
+   "part_number": "MCR10EZPD1002",
+   "fields": {
+    "type": {
+     "value": "FLM",
+     "evidence": [
+      {
+       "page": 3,
+       "quote": "High reliability metal glazed thick film."
+      }
+     ]
+    },
+    "resistance": {
+     "value": "10k",
+     "evidence": [
+      {
+       "page": 5,
+       "quote": "Resistance code, 3 or 4 digits."
+      },
+      {
+       "page": 5,
+       "quote": "2204",
+       "note": "example: 2204 = 2.2MΩ"
+      }
+     ]
+    },
+    "tolerance": {
+     "value": "0.5%",
+     "evidence": [
+      {
+       "page": 5,
+       "quote": "D (±0.5%)"
+      }
+     ]
+    },
+    "voltage": {
+     "value": "150V",
+     "evidence": [
+      {
+       "page": 3,
+       "quote": "150",
+       "row": "△MCR10",
+       "col": "Limiting"
+      }
+     ]
+    },
+    "power": {
+     "value": "1/10W",
+     "evidence": [
+      {
+       "page": 3,
+       "quote": "0.1",
+       "row": "△MCR10",
+       "col": "Rated"
+      }
+     ],
+     "why": "MCR10 has two ratings. 0.1 is the one beside D (±0.5%); 0.125 is beside F and J."
+    },
+    "array": {
+     "expect": "absent"
+    },
+    "size": {
+     "value": "2012",
+     "evidence": [
+      {
+       "page": 5,
+       "quote": "(2012)",
+       "row": "10",
+       "col": "(mm)"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "datasheet": "rohm_mcr.pdf",
+   "manufacturer": "ROHM",
+   "part_number": "MCR03SEQPJ103",
+   "fields": {
+    "type": {
+     "value": null,
+     "expect": "flag",
+     "why": "Thick film is stated only for the MCR series, not for MCRS, which this part is.",
+     "evidence": []
+    },
+    "resistance": {
+     "value": "10k",
+     "evidence": [
+      {
+       "page": 4,
+       "quote": "Resistance code, 3 or 4 digits."
+      },
+      {
+       "page": 4,
+       "quote": "105",
+       "note": "example: 105 = 1MΩ"
+      }
+     ]
+    },
+    "tolerance": {
+     "value": "5%",
+     "evidence": [
+      {
+       "page": 4,
+       "quote": "J (±5%) (Including jumper type)"
+      }
+     ]
+    },
+    "voltage": {
+     "value": "150V",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "150",
+       "row": "MCR03S",
+       "col": "Limiting"
+      }
+     ]
+    },
+    "power": {
+     "value": "1/8W",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "0.125",
+       "row": "MCR03S",
+       "col": "power"
+      }
+     ]
+    },
+    "array": {
+     "expect": "absent"
+    },
+    "size": {
+     "value": "1608",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "1608",
+       "row": "MCR03S",
+       "col": "(mm)"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "datasheet": "rohm_mnr.pdf",
+   "manufacturer": "ROHM",
+   "part_number": "MNR14E0APJ103",
+   "fields": {
+    "type": {
+     "value": null,
+     "expect": "flag",
+     "why": "The datasheet never says film, metal or wirewound.",
+     "evidence": []
+    },
+    "resistance": {
+     "value": "10k",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "Resistance code, 3 digits."
+      }
+     ]
+    },
+    "tolerance": {
+     "value": "5%",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "J (±5%) (Including jumper type)"
+      }
+     ]
+    },
+    "voltage": {
+     "value": "50V",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "50",
+       "row": "△MNR14",
+       "col": "(V)"
+      }
+     ]
+    },
+    "power": {
+     "value": "1/16W",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "0.063/Element",
+       "row": "△MNR14",
+       "col": "(W)"
+      }
+     ]
+    },
+    "array": {
+     "value": "A-4",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "1608 × 4",
+       "row": "△MNR14",
+       "col": "(mm)"
+      }
+     ]
+    },
+    "size": {
+     "value": null,
+     "expect": "flag",
+     "why": "Only the size of one element is printed. The whole package size is not given.",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "1608 × 4",
+       "row": "△MNR14",
+       "col": "(mm)"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "datasheet": "rohm_mnr.pdf",
+   "manufacturer": "ROHM",
+   "part_number": "MNR18E0APJ222",
+   "fields": {
+    "type": {
+     "value": null,
+     "expect": "flag",
+     "why": "The datasheet never says film, metal or wirewound.",
+     "evidence": []
+    },
+    "resistance": {
+     "value": "2k2",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "Resistance code, 3 digits."
+      }
+     ]
+    },
+    "tolerance": {
+     "value": "5%",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "J (±5%) (Including jumper type)"
+      }
+     ]
+    },
+    "voltage": {
+     "value": "25V",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "25",
+       "row": "△MNR18",
+       "col": "(V)"
+      }
+     ]
+    },
+    "power": {
+     "value": "1/16W",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "0.063/Element",
+       "row": "△MNR18",
+       "col": "(W)"
+      }
+     ]
+    },
+    "array": {
+     "value": "A-8",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "1605 × 8",
+       "row": "△MNR18",
+       "col": "(mm)"
+      }
+     ]
+    },
+    "size": {
+     "value": null,
+     "expect": "flag",
+     "why": "Only the size of one element is printed. The whole package size is not given.",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "1605 × 8",
+       "row": "△MNR18",
+       "col": "(mm)"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "datasheet": "rohm_mnr.pdf",
+   "manufacturer": "ROHM",
+   "part_number": "MNR02M0APJ000",
+   "fields": {
+    "type": {
+     "value": null,
+     "expect": "flag",
+     "why": "The datasheet never says film, metal or wirewound.",
+     "evidence": []
+    },
+    "resistance": {
+     "value": "0R",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "000 denotes jumper type."
+      }
+     ]
+    },
+    "tolerance": {
+     "expect": "absent"
+    },
+    "voltage": {
+     "expect": "absent"
+    },
+    "power": {
+     "expect": "absent"
+    },
+    "array": {
+     "value": "A-2",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "1005 × 2",
+       "row": "△MNR02",
+       "col": "(mm)"
+      }
+     ]
+    },
+    "size": {
+     "value": null,
+     "expect": "flag",
+     "why": "Only the size of one element is printed. The whole package size is not given.",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "1005 × 2",
+       "row": "△MNR02",
+       "col": "(mm)"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "datasheet": "susumu_rg.pdf",
+   "manufacturer": "Susumu",
+   "part_number": "RG1608P-103-B-T5",
+   "fields": {
+    "type": {
+     "value": "FLM",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "Metal thin film chip resistors"
+      }
+     ],
+     "why": "Metal thin film is a film, so FLM, not MTL."
+    },
+    "resistance": {
+     "value": "10k",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "(E-24: 3 digit, E-96: 4 digit, RG3216: all 4 digit)"
+      }
+     ]
+    },
+    "tolerance": {
+     "value": "0.1%",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "±0.1% (B)"
+      }
+     ]
+    },
+    "voltage": {
+     "value": "100V",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "100V",
+       "row": "RG１６０８",
+       "col": "Maximum"
+      }
+     ]
+    },
+    "power": {
+     "value": null,
+     "expect": "flag",
+     "why": "Three ratings (low, regular, high) and the part number does not choose one.",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "1/16W",
+       "row": "RG１６０８",
+       "col": "Low"
+      },
+      {
+       "page": 1,
+       "quote": "1/10W",
+       "row": "RG１６０８",
+       "col": "Regular"
+      },
+      {
+       "page": 1,
+       "quote": "1/6W",
+       "row": "RG１６０８",
+       "col": "High"
+      }
+     ]
+    },
+    "array": {
+     "expect": "absent"
+    },
+    "size": {
+     "value": "1608",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "1.60±0.20",
+       "row": "0603",
+       "col": "L"
+      },
+      {
+       "page": 1,
+       "quote": "0.80±0.20",
+       "row": "0603",
+       "col": "W"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "datasheet": "susumu_rg.pdf",
+   "manufacturer": "Susumu",
+   "part_number": "RG2012N-4751-W-T5",
+   "fields": {
+    "type": {
+     "value": "FLM",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "Metal thin film chip resistors"
+      }
+     ],
+     "why": "Metal thin film is a film, so FLM, not MTL."
+    },
+    "resistance": {
+     "value": "4k75",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "(E-24: 3 digit, E-96: 4 digit, RG3216: all 4 digit)"
+      }
+     ]
+    },
+    "tolerance": {
+     "value": "0.05%",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "±0.05% (W)"
+      }
+     ]
+    },
+    "voltage": {
+     "value": "150V",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "150V",
+       "row": "RG２０１２",
+       "col": "Maximum"
+      }
+     ]
+    },
+    "power": {
+     "value": null,
+     "expect": "flag",
+     "why": "Three ratings (low, regular, high) and the part number does not choose one.",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "1/10W",
+       "row": "RG２０１２",
+       "col": "Low"
+      },
+      {
+       "page": 1,
+       "quote": "1/8W",
+       "row": "RG２０１２",
+       "col": "Regular"
+      },
+      {
+       "page": 1,
+       "quote": "1/4W",
+       "row": "RG２０１２",
+       "col": "High"
+      }
+     ]
+    },
+    "array": {
+     "expect": "absent"
+    },
+    "size": {
+     "value": "2012",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "2.00±0.20",
+       "row": "0805",
+       "col": "L"
+      },
+      {
+       "page": 1,
+       "quote": "1.25±0.20",
+       "row": "0805",
+       "col": "W"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "datasheet": "susumu_rg.pdf",
+   "manufacturer": "Susumu",
+   "part_number": "RG1005P-222-D-T10",
+   "fields": {
+    "type": {
+     "value": "FLM",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "Metal thin film chip resistors"
+      }
+     ],
+     "why": "Metal thin film is a film, so FLM, not MTL."
+    },
+    "resistance": {
+     "value": "2k2",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "(E-24: 3 digit, E-96: 4 digit, RG3216: all 4 digit)"
+      }
+     ]
+    },
+    "tolerance": {
+     "value": "0.5%",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "±0.5%(D)"
+      }
+     ]
+    },
+    "voltage": {
+     "value": "75V",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "75V",
+       "row": "RG１００５",
+       "col": "Maximum"
+      }
+     ]
+    },
+    "power": {
+     "value": null,
+     "expect": "flag",
+     "why": "Three ratings (low, regular, high) and the part number does not choose one.",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "1/32W",
+       "row": "RG１００５",
+       "col": "Low"
+      },
+      {
+       "page": 1,
+       "quote": "1/16W",
+       "row": "RG１００５",
+       "col": "Regular"
+      },
+      {
+       "page": 1,
+       "quote": "1/8W",
+       "row": "RG１００５",
+       "col": "High"
+      }
+     ]
+    },
+    "array": {
+     "expect": "absent"
+    },
+    "size": {
+     "value": "1005",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "1.0±0.05",
+       "row": "0402",
+       "col": "L"
+      },
+      {
+       "page": 1,
+       "quote": "0.50±0.05",
+       "row": "0402",
+       "col": "W"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "datasheet": "walsin_wr.pdf",
+   "manufacturer": "Walsin",
+   "part_number": "WR06X1002FTL",
+   "fields": {
+    "type": {
+     "value": "FLM",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "Thick Film General Purpose Chip Resistors"
+      }
+     ]
+    },
+    "resistance": {
+     "value": "10k",
+     "evidence": [
+      {
+       "page": 4,
+       "quote": "3 significant digits followed by no. of zeros"
+      }
+     ]
+    },
+    "tolerance": {
+     "value": "1%",
+     "evidence": [
+      {
+       "page": 4,
+       "quote": "F : ±1%"
+      }
+     ]
+    },
+    "voltage": {
+     "value": "75V",
+     "evidence": [
+      {
+       "page": 3,
+       "quote": "75V",
+       "row": "Max. Operation",
+       "col": "WR06X"
+      }
+     ]
+    },
+    "power": {
+     "value": "1/10W",
+     "evidence": [
+      {
+       "page": 3,
+       "quote": "1/10W",
+       "row": "Max. dissipation",
+       "col": "WR06W"
+      }
+     ]
+    },
+    "array": {
+     "expect": "absent"
+    },
+    "size": {
+     "value": "1608",
+     "evidence": [
+      {
+       "page": 3,
+       "quote": "(1608)",
+       "row": "Size code",
+       "col": "WR06X"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "datasheet": "walsin_wr.pdf",
+   "manufacturer": "Walsin",
+   "part_number": "WR06X000 PTL",
+   "fields": {
+    "type": {
+     "value": "FLM",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "Thick Film General Purpose Chip Resistors"
+      }
+     ]
+    },
+    "resistance": {
+     "value": "0R",
+     "evidence": [
+      {
+       "page": 4,
+       "quote": "P tol. ≤ 50mΩ=000_"
+      }
+     ]
+    },
+    "tolerance": {
+     "expect": "absent"
+    },
+    "voltage": {
+     "expect": "absent"
+    },
+    "power": {
+     "expect": "absent"
+    },
+    "array": {
+     "expect": "absent"
+    },
+    "size": {
+     "value": "1608",
+     "evidence": [
+      {
+       "page": 3,
+       "quote": "(1608)",
+       "row": "Size code",
+       "col": "WR06X"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "datasheet": "walsin_wr.pdf",
+   "manufacturer": "Walsin",
+   "part_number": "WR25X472 JTL",
+   "fields": {
+    "type": {
+     "value": "FLM",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "Thick Film General Purpose Chip Resistors"
+      }
+     ]
+    },
+    "resistance": {
+     "value": "4k7",
+     "evidence": [
+      {
+       "page": 4,
+       "quote": "2 significant digits followed by no. of zeros and a blank"
+      }
+     ]
+    },
+    "tolerance": {
+     "value": "5%",
+     "evidence": [
+      {
+       "page": 4,
+       "quote": "J : ±5%"
+      }
+     ]
+    },
+    "voltage": {
+     "value": "250V",
+     "evidence": [
+      {
+       "page": 3,
+       "quote": "250V",
+       "row": "Max. Operation",
+       "col": "WR25X"
+      }
+     ]
+    },
+    "power": {
+     "value": "1W",
+     "evidence": [
+      {
+       "page": 3,
+       "quote": "1W",
+       "row": "Max. dissipation",
+       "col": "WR25W"
+      }
+     ]
+    },
+    "array": {
+     "expect": "absent"
+    },
+    "size": {
+     "value": "6332",
+     "evidence": [
+      {
+       "page": 3,
+       "quote": "(6432)",
+       "row": "Size code",
+       "col": "WR25X"
+      }
+     ],
+     "why": "This datasheet prints 6432 for 2512. The library uses one name per size: 6332."
+    }
+   }
+  },
+  {
+   "datasheet": "tt_wcr.pdf",
+   "manufacturer": "TT Electronics",
+   "part_number": "WCR1206-10KFI",
+   "fields": {
+    "type": {
+     "value": null,
+     "expect": "flag",
+     "why": "It says \"ruthenium oxide resistance element\", but never film, metal or wirewound.",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "ruthenium oxide resistance element"
+      }
+     ]
+    },
+    "resistance": {
+     "value": "10k",
+     "evidence": [
+      {
+       "page": 3,
+       "quote": "K = kilohms"
+      },
+      {
+       "page": 3,
+       "quote": "WCR1206-10KFI (1206, 10 kilohms ±1%, standard grade, Pb-free)"
+      }
+     ]
+    },
+    "tolerance": {
+     "value": "1%",
+     "evidence": [
+      {
+       "page": 3,
+       "quote": "F = ±1%"
+      }
+     ]
+    },
+    "voltage": {
+     "value": "200V",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "200",
+       "row": "Limiting element",
+       "col": "WCR1210"
+      }
+     ]
+    },
+    "power": {
+     "value": "1/4W",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "0.25",
+       "row": "Power rating",
+       "col": "WCR1206"
+      }
+     ]
+    },
+    "array": {
+     "expect": "absent"
+    },
+    "size": {
+     "value": "3216",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "3.1",
+       "row": "WCR1206",
+       "col": "L"
+      },
+      {
+       "page": 1,
+       "quote": "1.55",
+       "row": "WCR1206",
+       "col": "W"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "datasheet": "tt_wcr.pdf",
+   "manufacturer": "TT Electronics",
+   "part_number": "WCR0402-4K7FA",
+   "fields": {
+    "type": {
+     "value": null,
+     "expect": "flag",
+     "why": "It says \"ruthenium oxide resistance element\", but never film, metal or wirewound.",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "ruthenium oxide resistance element"
+      }
+     ]
+    },
+    "resistance": {
+     "value": "4k7",
+     "evidence": [
+      {
+       "page": 3,
+       "quote": "K = kilohms"
+      }
+     ]
+    },
+    "tolerance": {
+     "value": "1%",
+     "evidence": [
+      {
+       "page": 3,
+       "quote": "F = ±1%"
+      }
+     ]
+    },
+    "voltage": {
+     "value": "50V",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "50",
+       "row": "Limiting element",
+       "col": "WCR0402"
+      }
+     ]
+    },
+    "power": {
+     "value": "1/16W",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "0.063",
+       "row": "Power rating",
+       "col": "WCR0402"
+      }
+     ]
+    },
+    "array": {
+     "expect": "absent"
+    },
+    "size": {
+     "value": "1005",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "1",
+       "row": "WCR0402",
+       "col": "L"
+      },
+      {
+       "page": 1,
+       "quote": "0.5",
+       "row": "WCR0402",
+       "col": "W"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "datasheet": "tt_wcr.pdf",
+   "manufacturer": "TT Electronics",
+   "part_number": "WCR0603-R005JI",
+   "fields": {
+    "type": {
+     "value": null,
+     "expect": "flag",
+     "why": "It says \"ruthenium oxide resistance element\", but never film, metal or wirewound.",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "ruthenium oxide resistance element"
+      }
+     ]
+    },
+    "resistance": {
+     "value": "0R",
+     "evidence": [
+      {
+       "page": 3,
+       "quote": "For zero-ohm jumper chips use the dummy value and tolerance code R005J."
+      }
+     ],
+     "why": "R005 is a dummy code for a jumper, not 5 milliohms."
+    },
+    "tolerance": {
+     "expect": "absent"
+    },
+    "voltage": {
+     "expect": "absent"
+    },
+    "power": {
+     "expect": "absent"
+    },
+    "array": {
+     "expect": "absent"
+    },
+    "size": {
+     "value": "1608",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "1.6",
+       "row": "WCR0603",
+       "col": "L"
+      },
+      {
+       "page": 1,
+       "quote": "0.8",
+       "row": "WCR0603",
+       "col": "W"
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

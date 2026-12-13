@@ -1,0 +1,1053 @@
+{
+ "status": "Checked by the owner 2026-12-13, after the reader was frozen and before it was run on these.",
+ "parts": [
+  {
+   "datasheet": "cts_74x.pdf",
+   "manufacturer": "CTS",
+   "part_number": "742C083103JP",
+   "fields": {
+    "type": {
+     "value": "FLM",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "Low Cost Thick Film Technology"
+      }
+     ]
+    },
+    "resistance": {
+     "value": "10k",
+     "evidence": [
+      {
+       "page": 2,
+       "quote": "1st and 2nd digits are resistor, 3rd digit is number of zeros."
+      },
+      {
+       "page": 8,
+       "quote": "103"
+      }
+     ]
+    },
+    "tolerance": {
+     "value": "5%",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "±5%",
+       "row": "J",
+       "col": "Tolerance"
+      }
+     ]
+    },
+    "voltage": {
+     "value": "50V",
+     "evidence": [
+      {
+       "page": 2,
+       "quote": "50V",
+       "row": "742",
+       "col": "Voltage"
+      }
+     ]
+    },
+    "power": {
+     "value": "1/16W",
+     "evidence": [
+      {
+       "page": 2,
+       "quote": "0.063",
+       "row": "742",
+       "col": "Per Resistor"
+      },
+      {
+       "page": 2,
+       "quote": "Power Per Resistor"
+      }
+     ]
+    },
+    "array": {
+     "value": "A-4",
+     "evidence": [
+      {
+       "page": 5,
+       "quote": "4",
+       "row": "742C083",
+       "col": "Resistors"
+      }
+     ]
+    },
+    "size": {
+     "value": "3216",
+     "evidence": [
+      {
+       "page": 5,
+       "quote": "3.20 ±0.20",
+       "row": "742C083",
+       "col": "L"
+      },
+      {
+       "page": 5,
+       "quote": "1.60 ±0.20",
+       "row": "742C083",
+       "col": "W"
+      }
+     ],
+     "why": "Whole package, 3.2 x 1.6 mm."
+    }
+   }
+  },
+  {
+   "datasheet": "cts_74x.pdf",
+   "manufacturer": "CTS",
+   "part_number": "741X0831001FP",
+   "fields": {
+    "type": {
+     "value": "FLM",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "Low Cost Thick Film Technology"
+      }
+     ]
+    },
+    "resistance": {
+     "value": "1k",
+     "evidence": [
+      {
+       "page": 2,
+       "quote": "First three digits are resistor value, 4th digit is number of zeros."
+      }
+     ]
+    },
+    "tolerance": {
+     "value": "1%",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "±1%",
+       "row": "F",
+       "col": "Tolerance"
+      }
+     ]
+    },
+    "voltage": {
+     "value": "25V",
+     "evidence": [
+      {
+       "page": 2,
+       "quote": "25V",
+       "row": "741",
+       "col": "Voltage"
+      }
+     ]
+    },
+    "power": {
+     "value": "1/16W",
+     "evidence": [
+      {
+       "page": 2,
+       "quote": "0.063",
+       "row": "741",
+       "col": "Per Resistor"
+      },
+      {
+       "page": 2,
+       "quote": "Power Per Resistor"
+      }
+     ]
+    },
+    "array": {
+     "value": "A-4",
+     "evidence": [
+      {
+       "page": 5,
+       "quote": "4",
+       "row": "741X083",
+       "col": "Resistors"
+      }
+     ]
+    },
+    "size": {
+     "value": "SMT",
+     "evidence": [
+      {
+       "page": 5,
+       "quote": "2.00 ±0.20",
+       "row": "741X083",
+       "col": "L"
+      },
+      {
+       "page": 5,
+       "quote": "1.00 ±0.20",
+       "row": "741X083",
+       "col": "W"
+      }
+     ],
+     "why": "2.0 x 1.0 mm is not a standard chip size."
+    }
+   }
+  },
+  {
+   "datasheet": "cts_74x.pdf",
+   "manufacturer": "CTS",
+   "part_number": "744X083472JP",
+   "fields": {
+    "type": {
+     "value": "FLM",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "Low Cost Thick Film Technology"
+      }
+     ]
+    },
+    "resistance": {
+     "value": "4k7",
+     "evidence": [
+      {
+       "page": 2,
+       "quote": "1st and 2nd digits are resistor, 3rd digit is number of zeros."
+      },
+      {
+       "page": 8,
+       "quote": "472"
+      }
+     ]
+    },
+    "tolerance": {
+     "value": "5%",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "±5%",
+       "row": "J",
+       "col": "Tolerance"
+      }
+     ]
+    },
+    "voltage": {
+     "value": "200V",
+     "evidence": [
+      {
+       "page": 2,
+       "quote": "200V",
+       "row": "744",
+       "col": "Voltage"
+      }
+     ]
+    },
+    "power": {
+     "value": "1/8W",
+     "evidence": [
+      {
+       "page": 2,
+       "quote": "0.125",
+       "row": "744",
+       "col": "Per Resistor"
+      },
+      {
+       "page": 2,
+       "quote": "Power Per Resistor"
+      }
+     ]
+    },
+    "array": {
+     "value": "A-4",
+     "evidence": [
+      {
+       "page": 5,
+       "quote": "4",
+       "row": "744X083",
+       "col": "Resistors"
+      }
+     ]
+    },
+    "size": {
+     "value": "SMT",
+     "evidence": [
+      {
+       "page": 5,
+       "quote": "5.80 ±0.20",
+       "row": "744X083",
+       "col": "L"
+      },
+      {
+       "page": 5,
+       "quote": "3.20 ±0.20",
+       "row": "744X083",
+       "col": "W"
+      }
+     ],
+     "why": "5.8 x 3.2 mm is not a standard chip size."
+    }
+   }
+  },
+  {
+   "datasheet": "samsung.pdf",
+   "manufacturer": "Samsung",
+   "part_number": "RC2012J103CS",
+   "fields": {
+    "type": {
+     "value": null,
+     "expect": "flag",
+     "why": "Film is said only of other series in this catalogue, never of this one.",
+     "evidence": [
+      {
+       "page": 11,
+       "quote": "thick film type low ohm resistors",
+       "note": "about the RUT series"
+      }
+     ]
+    },
+    "resistance": {
+     "value": "10k",
+     "evidence": [
+      {
+       "page": 6,
+       "quote": "103"
+      },
+      {
+       "page": 6,
+       "quote": "Left 2 digits represent"
+      }
+     ]
+    },
+    "tolerance": {
+     "value": "5%",
+     "evidence": [
+      {
+       "page": 6,
+       "quote": "J : ±5%"
+      }
+     ]
+    },
+    "voltage": {
+     "value": "150V",
+     "evidence": [
+      {
+       "page": 6,
+       "quote": "150",
+       "row": "RC2012",
+       "col": "Voltage"
+      }
+     ]
+    },
+    "power": {
+     "value": "1/8W",
+     "evidence": [
+      {
+       "page": 6,
+       "quote": "1/8",
+       "row": "RC2012",
+       "col": "Power"
+      }
+     ]
+    },
+    "array": {
+     "expect": "absent"
+    },
+    "size": {
+     "value": "2012",
+     "evidence": [
+      {
+       "page": 6,
+       "quote": "0805",
+       "row": "RC2012",
+       "col": "Size"
+      },
+      {
+       "page": 6,
+       "quote": "2.00 ± 0.20",
+       "row": "RC2012",
+       "col": "L"
+      },
+      {
+       "page": 6,
+       "quote": "1.25 ± 0.15",
+       "row": "RC2012",
+       "col": "W"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "datasheet": "samsung.pdf",
+   "manufacturer": "Samsung",
+   "part_number": "RC6432F1002CS",
+   "fields": {
+    "type": {
+     "value": null,
+     "expect": "flag",
+     "why": "Film is said only of other series in this catalogue, never of this one.",
+     "evidence": [
+      {
+       "page": 11,
+       "quote": "thick film type low ohm resistors",
+       "note": "about the RUT series"
+      }
+     ]
+    },
+    "resistance": {
+     "value": "10k",
+     "evidence": [
+      {
+       "page": 6,
+       "quote": "1002"
+      },
+      {
+       "page": 6,
+       "quote": "Left 3 digits represent"
+      }
+     ]
+    },
+    "tolerance": {
+     "value": "1%",
+     "evidence": [
+      {
+       "page": 6,
+       "quote": "F : ±1%"
+      }
+     ]
+    },
+    "voltage": {
+     "value": "200V",
+     "evidence": [
+      {
+       "page": 6,
+       "quote": "200",
+       "row": "RC6432",
+       "col": "Voltage"
+      }
+     ]
+    },
+    "power": {
+     "value": "1W",
+     "evidence": [
+      {
+       "page": 6,
+       "quote": "1",
+       "row": "RC6432",
+       "col": "Power"
+      }
+     ]
+    },
+    "array": {
+     "expect": "absent"
+    },
+    "size": {
+     "value": "6332",
+     "evidence": [
+      {
+       "page": 6,
+       "quote": "2512",
+       "row": "RC6432",
+       "col": "Size"
+      },
+      {
+       "page": 6,
+       "quote": "6.30 ± 0.20",
+       "row": "RC6432",
+       "col": "L"
+      },
+      {
+       "page": 6,
+       "quote": "3.20 ± 0.20",
+       "row": "RC6432",
+       "col": "W"
+      }
+     ],
+     "why": "Samsung calls it 6432. Your rule: 2512 is always 6332."
+    }
+   }
+  },
+  {
+   "datasheet": "samsung.pdf",
+   "manufacturer": "Samsung",
+   "part_number": "RP104PJ103CS",
+   "fields": {
+    "type": {
+     "value": null,
+     "expect": "flag",
+     "why": "Film is said only of other series in this catalogue, never of this one.",
+     "evidence": [
+      {
+       "page": 11,
+       "quote": "thick film type low ohm resistors",
+       "note": "about the RUT series"
+      }
+     ]
+    },
+    "resistance": {
+     "value": "10k",
+     "evidence": [
+      {
+       "page": 10,
+       "quote": "3 digits coding"
+      },
+      {
+       "page": 6,
+       "quote": "103"
+      }
+     ]
+    },
+    "tolerance": {
+     "value": "5%",
+     "evidence": [
+      {
+       "page": 10,
+       "quote": "J : ±5%"
+      }
+     ]
+    },
+    "voltage": {
+     "value": "25V",
+     "evidence": [
+      {
+       "page": 10,
+       "quote": "25",
+       "row": "RP104P",
+       "col": "Voltage"
+      }
+     ]
+    },
+    "power": {
+     "value": null,
+     "expect": "flag",
+     "why": "1/16 W is listed, but the page does not say if it is per resistor or for the package.",
+     "evidence": [
+      {
+       "page": 10,
+       "quote": "1/16",
+       "row": "RP104P",
+       "col": "Power"
+      }
+     ]
+    },
+    "array": {
+     "value": "A-4",
+     "evidence": [
+      {
+       "page": 10,
+       "quote": "4P : 4 Pieces"
+      }
+     ]
+    },
+    "size": {
+     "value": "SMT",
+     "evidence": [
+      {
+       "page": 10,
+       "quote": "2.00 ± 0.10",
+       "row": "RP104P",
+       "col": "L"
+      },
+      {
+       "page": 10,
+       "quote": "1.00 ± 0.10",
+       "row": "RP104P",
+       "col": "W"
+      }
+     ],
+     "why": "2.0 x 1.0 mm is not a standard chip size."
+    }
+   }
+  },
+  {
+   "datasheet": "viking_cr.pdf",
+   "manufacturer": "Viking",
+   "part_number": "CR-03FL7---10R",
+   "fields": {
+    "type": {
+     "value": "FLM",
+     "evidence": [
+      {
+       "page": 2,
+       "quote": "Thick Film Chip Resistor"
+      }
+     ]
+    },
+    "resistance": {
+     "value": "10R",
+     "evidence": [
+      {
+       "page": 3,
+       "quote": "1R2: 1.2Ω",
+       "note": "example showing how R is read"
+      }
+     ]
+    },
+    "tolerance": {
+     "value": "1%",
+     "evidence": [
+      {
+       "page": 3,
+       "quote": "F: ±1%"
+      }
+     ]
+    },
+    "voltage": {
+     "value": "75V",
+     "evidence": [
+      {
+       "page": 3,
+       "quote": "75V",
+       "row": "CR-03",
+       "col": "Operating"
+      }
+     ]
+    },
+    "power": {
+     "value": "1/10W",
+     "evidence": [
+      {
+       "page": 3,
+       "quote": "1/10W",
+       "row": "CR-03",
+       "col": "Rating"
+      }
+     ]
+    },
+    "array": {
+     "expect": "absent"
+    },
+    "size": {
+     "value": "1608",
+     "evidence": [
+      {
+       "page": 2,
+       "quote": "0603",
+       "row": "CR-03",
+       "col": "(Inch)"
+      },
+      {
+       "page": 2,
+       "quote": "1.60±0.10",
+       "row": "CR-03",
+       "col": "L"
+      },
+      {
+       "page": 2,
+       "quote": "0.80±0.10",
+       "row": "CR-03",
+       "col": "W"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "datasheet": "viking_cr.pdf",
+   "manufacturer": "Viking",
+   "part_number": "CR-03JL7----0R",
+   "fields": {
+    "type": {
+     "value": "FLM",
+     "evidence": [
+      {
+       "page": 2,
+       "quote": "Thick Film Chip Resistor"
+      }
+     ]
+    },
+    "resistance": {
+     "value": "0R",
+     "evidence": [
+      {
+       "page": 3,
+       "quote": "0Ω (<50mΩ)",
+       "row": "CR-03"
+      },
+      {
+       "page": 3,
+       "quote": "Jumper: 1A",
+       "row": "CR-03"
+      }
+     ]
+    },
+    "tolerance": {
+     "expect": "absent"
+    },
+    "voltage": {
+     "expect": "absent"
+    },
+    "power": {
+     "expect": "absent"
+    },
+    "array": {
+     "expect": "absent"
+    },
+    "size": {
+     "value": "1608",
+     "evidence": [
+      {
+       "page": 2,
+       "quote": "0603",
+       "row": "CR-03",
+       "col": "(Inch)"
+      },
+      {
+       "page": 2,
+       "quote": "1.60±0.10",
+       "row": "CR-03",
+       "col": "L"
+      },
+      {
+       "page": 2,
+       "quote": "0.80±0.10",
+       "row": "CR-03",
+       "col": "W"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "datasheet": "viking_cr.pdf",
+   "manufacturer": "Viking",
+   "part_number": "CR-12JL4---4K7",
+   "fields": {
+    "type": {
+     "value": "FLM",
+     "evidence": [
+      {
+       "page": 2,
+       "quote": "Thick Film Chip Resistor"
+      }
+     ]
+    },
+    "resistance": {
+     "value": "4k7",
+     "evidence": [
+      {
+       "page": 3,
+       "quote": "3K3: 3.3KΩ",
+       "note": "example showing how K is read"
+      }
+     ]
+    },
+    "tolerance": {
+     "value": "5%",
+     "evidence": [
+      {
+       "page": 3,
+       "quote": "J: ±5%"
+      }
+     ]
+    },
+    "voltage": {
+     "value": "250V",
+     "evidence": [
+      {
+       "page": 4,
+       "quote": "250V",
+       "row": "CR-12",
+       "col": "Operating"
+      }
+     ]
+    },
+    "power": {
+     "value": "1W",
+     "evidence": [
+      {
+       "page": 4,
+       "quote": "1W",
+       "row": "CR-12",
+       "col": "Rated Current"
+      }
+     ],
+     "why": "L is the standard type. The 2W rating is for type P, high power."
+    },
+    "array": {
+     "expect": "absent"
+    },
+    "size": {
+     "value": "6332",
+     "evidence": [
+      {
+       "page": 2,
+       "quote": "2512",
+       "row": "CR-12",
+       "col": "(Inch)"
+      },
+      {
+       "page": 2,
+       "quote": "6.35±0.10",
+       "row": "CR-12",
+       "col": "L"
+      },
+      {
+       "page": 2,
+       "quote": "3.10±0.15",
+       "row": "CR-12",
+       "col": "W"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "datasheet": "viking_ar.pdf",
+   "manufacturer": "Viking",
+   "part_number": "AR03BTBX1001",
+   "fields": {
+    "type": {
+     "value": "FLM",
+     "evidence": [
+      {
+       "page": 2,
+       "quote": "Thin Film Precision Chip Resistor"
+      }
+     ]
+    },
+    "resistance": {
+     "value": "1k",
+     "evidence": [
+      {
+       "page": 3,
+       "quote": "1001: 1KΩ",
+       "note": "example showing how 4 digits are read"
+      }
+     ]
+    },
+    "tolerance": {
+     "value": "0.1%",
+     "evidence": [
+      {
+       "page": 3,
+       "quote": "B: ±0.1%"
+      }
+     ]
+    },
+    "voltage": {
+     "value": "75V",
+     "evidence": [
+      {
+       "page": 4,
+       "quote": "75V",
+       "row": "(0603)",
+       "col": "Voltage"
+      }
+     ]
+    },
+    "power": {
+     "value": "1/10W",
+     "evidence": [
+      {
+       "page": 3,
+       "quote": "X: 1/10W"
+      },
+      {
+       "page": 4,
+       "quote": "1/10W",
+       "row": "(0603)",
+       "col": "Rating"
+      }
+     ],
+     "why": "The X in the part number asks for 1/10W, which is in the high power table."
+    },
+    "array": {
+     "expect": "absent"
+    },
+    "size": {
+     "value": "1608",
+     "evidence": [
+      {
+       "page": 2,
+       "quote": "0603",
+       "row": "AR03",
+       "col": "(Inch)"
+      },
+      {
+       "page": 2,
+       "quote": "1.55±0.10",
+       "row": "AR03",
+       "col": "L"
+      },
+      {
+       "page": 2,
+       "quote": "0.80±0.10",
+       "row": "AR03",
+       "col": "W"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "datasheet": "viking_ar.pdf",
+   "manufacturer": "Viking",
+   "part_number": "AR05DTC1002",
+   "fields": {
+    "type": {
+     "value": "FLM",
+     "evidence": [
+      {
+       "page": 2,
+       "quote": "Thin Film Precision Chip Resistor"
+      }
+     ]
+    },
+    "resistance": {
+     "value": "10k",
+     "evidence": [
+      {
+       "page": 3,
+       "quote": "1001: 1KΩ",
+       "note": "example showing how 4 digits are read"
+      }
+     ]
+    },
+    "tolerance": {
+     "value": "0.5%",
+     "evidence": [
+      {
+       "page": 3,
+       "quote": "D: ±0.5%"
+      }
+     ]
+    },
+    "voltage": {
+     "value": "100V",
+     "evidence": [
+      {
+       "page": 3,
+       "quote": "100V",
+       "row": "AR05",
+       "col": "Voltage"
+      }
+     ]
+    },
+    "power": {
+     "value": "1/10W",
+     "evidence": [
+      {
+       "page": 3,
+       "quote": "Standard part no need for power rating code."
+      },
+      {
+       "page": 3,
+       "quote": "1/10W",
+       "row": "AR05",
+       "col": "Rating"
+      }
+     ],
+     "why": "No power letter in the part number means the standard rating."
+    },
+    "array": {
+     "expect": "absent"
+    },
+    "size": {
+     "value": "2012",
+     "evidence": [
+      {
+       "page": 2,
+       "quote": "0805",
+       "row": "AR05",
+       "col": "(Inch)"
+      },
+      {
+       "page": 2,
+       "quote": "2.00±0.15",
+       "row": "AR05",
+       "col": "L"
+      },
+      {
+       "page": 2,
+       "quote": "1.25±0.15",
+       "row": "AR05",
+       "col": "W"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "datasheet": "viking_ar.pdf",
+   "manufacturer": "Viking",
+   "part_number": "AR12FTCT1000",
+   "fields": {
+    "type": {
+     "value": "FLM",
+     "evidence": [
+      {
+       "page": 2,
+       "quote": "Thin Film Precision Chip Resistor"
+      }
+     ]
+    },
+    "resistance": {
+     "value": "100R",
+     "evidence": [
+      {
+       "page": 3,
+       "quote": "1001: 1KΩ",
+       "note": "example showing how 4 digits are read"
+      }
+     ]
+    },
+    "tolerance": {
+     "value": "1%",
+     "evidence": [
+      {
+       "page": 3,
+       "quote": "F: ±1%"
+      }
+     ]
+    },
+    "voltage": {
+     "value": "200V",
+     "evidence": [
+      {
+       "page": 5,
+       "quote": "200V",
+       "row": "AR12(2512)",
+       "col": "1W(Ultra)"
+      }
+     ]
+    },
+    "power": {
+     "value": "1W",
+     "evidence": [
+      {
+       "page": 3,
+       "quote": "T: 1W"
+      },
+      {
+       "page": 5,
+       "quote": "1W(Ultra)",
+       "row": "AR12(2512)"
+      }
+     ],
+     "why": "The T in the part number asks for 1W."
+    },
+    "array": {
+     "expect": "absent"
+    },
+    "size": {
+     "value": "6332",
+     "evidence": [
+      {
+       "page": 2,
+       "quote": "2512(1W)",
+       "row": "AR12(1W)1~100Ω",
+       "col": "(Inch)"
+      },
+      {
+       "page": 2,
+       "quote": "6.30±0.15",
+       "row": "AR12(1W)1~100Ω",
+       "col": "L"
+      },
+      {
+       "page": 2,
+       "quote": "3.10±0.15",
+       "row": "AR12(1W)1~100Ω",
+       "col": "W"
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+  "frozen": "2026-12-13",
+  "model": "gemma4:12b",
+  "practice": "140 of 159 correct, 0 wrong",
+  "sha256": {
+    "describer/__init__.py": "db694dc9c78d4663221954880ef5243c393d30a810da89a8ca0c2db78241e4db",
+    "describer/ai.py": "e5e25e8d1498d835f1af61a63fbaac029637ff808e208ef73047ba3aa42699c3",
+    "describer/export.py": "51b68d3b4702a90ee230f472e7e325e1e7692919b7aa0af6f23116460433064f",
+    "describer/fields.py": "4e8653d690cb1737fa670a6a9eace64256dc5ee5ef68458c6898f679eaec7c79",
+    "describer/general.py": "284ea9ea0e816bc87f342ab9ed696cdf605aaf2bbf1e925a43a5ca577c1de4d0",
+    "describer/layout_vishay.py": "edf795bf01bc974996a56f5b854d9b798978168b005bc1639b31f6917dfc053e",
+    "describer/layout_yageo.py": "6312f35285cd815698c16f9891616d4c14f9baabf759e0a2cbccbccc9ac4a54f",
+    "describer/library.py": "6719e3506c40b308d24313b4f0bfb30485e30b9c9b777a171630f65aaec83255",
+    "describer/model.py": "87a73084a6f07855cea11f07523da8b0f237b4195af617e7f0c21e2b42cb1fe3",
+    "describer/pdf.py": "5751c5fcef7e42e31db77cc2626b1c5806880595aae56af24ddf0a855f6e8151",
+    "describer/resistor.py": "b21a180811a6ac847ecc3d5669c3f804976f635c41e3648abc16ae787267633a",
+    "describer/tables.py": "4a88fb47bf60059915308800d2f9f7bfd3d867f97c76beebd7b02863ec401fc2",
+    "describer/units.py": "7d3814987a25ee8812d4443b8289b8dbe77975fe7d8fee0137a7d5bc3ae4b19e",
+    "tests/score.py": "cd8f87a4a160fdb269c10944545e06374564e3656e282f9fa632cccfb33cce98"
+  },
+  "model_digest": "6114515d63c17436a7c0417d82820ac65ad643e2806c5a3c89cb62846436ed0b"
+}

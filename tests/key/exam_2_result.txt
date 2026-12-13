@@ -1,0 +1,100 @@
+
+TA-I RM10BTN9532  (23 s)
+   RES FLM 95k3 0.1% [VOLTAGE?] 1/8W [SIZE?]
+   FLAGGED voltage: got nothing, key 150V. The datasheet lists more than one voltage for this part, and the part number does not choose.
+   FLAGGED size: got nothing, key 2012. The size code and the body dimensions could not be matched to one size.
+
+TA-I RM12DTN4221  (12 s)
+   RES FLM 4k22 0.5% [VOLTAGE?] 1/4W [SIZE?]
+   FLAGGED voltage: got nothing, key 200V. The datasheet lists more than one voltage for this part, and the part number does not choose.
+   FLAGGED size: got nothing, key 3216. The size code and the body dimensions could not be matched to one size.
+
+TA-I RM04DTN84R5  (12 s)
+   RES FLM 84R5 0.5% [VOLTAGE?] 1/16W [SIZE?]
+   FLAGGED voltage: got nothing, key 50V. The datasheet lists more than one voltage for this part, and the part number does not choose.
+   FLAGGED size: got nothing, key 1005. The size code and the body dimensions could not be matched to one size.
+
+TA-I CN34FTN1650  (8 s)
+   RES FLM 165R [TOLERANCE?] [50V?] [1/16W?] [ARRAY?] 3216
+   FLAGGED tolerance: got nothing, key 1%. More than one letter in the part number could be the tolerance, and nothing settles which.
+   FLAGGED voltage: got 50V, key 50V. Table row "CN34", under "Ratings & Characteristics : / Max. Working Voltage". The same rows also hold "Refer 4.2", which the tool could not read. Please confirm.
+   FLAGGED array: got nothing, key A-4. The datasheet mentions arrays, but the number of resistors in this part was not found.
+
+TA-I CN22FTN6653  (8 s)
+   RES FLM 665k [TOLERANCE?] [25V?] [1/16W?] [ARRAY?] SMT
+   FLAGGED tolerance: got nothing, key 1%. More than one letter in the part number could be the tolerance, and nothing settles which.
+   FLAGGED voltage: got 25V, key 25V. Table row "CN22", under "Ratings & Characteristics : / Max. Working Voltage". The same rows also hold "Refer 4.2", which the tool could not read. Please confirm.
+   FLAGGED array: got nothing, key A-2. The datasheet mentions arrays, but the number of resistors in this part was not found.
+
+TA-I CN24JTN121  (11 s)
+   RES FLM 120R 5% [25V?] [1/16W?] [ARRAY?] SMT
+   FLAGGED voltage: got 25V, key 25V. Table row "CN24", under "Ratings & Characteristics : / Max. Working Voltage". The same rows also hold "Refer 4.2", which the tool could not read. Please confirm.
+   FLAGGED array: got nothing, key A-4. The datasheet mentions arrays, but the number of resistors in this part was not found.
+
+Kamaya RMC06JPPA  (12 s)
+   RES FLM [RESISTANCE?] [TOLERANCE?] 25V 1/20W [SIZE?]
+   FLAGGED resistance: got nothing, key 0R. The resistance code could not be picked out of the part number with certainty.
+   WRONG   voltage: got 25V, key flag. Table row "RMC06", under "Limiting element voltage (V)".
+   WRONG   power: got 1/20W, key flag. Table row "RMC06", under "Rated dissipation (W)".
+   FLAGGED size: got nothing, key 0603. The size code and the body dimensions could not be matched to one size.
+
+Kamaya RMC63-392GTE  (7 s)
+   RES FLM 3k9 2% 200V 1W [SIZE?]
+   FLAGGED size: got nothing, key 6332. The size code and the body dimensions could not be matched to one size.
+
+Kamaya RMC50K2261FTE  (11 s)
+   RES FLM 2k26 1% 200V 3/4W [SIZE?]
+   FLAGGED size: got nothing, key 5025. The size code and the body dimensions could not be matched to one size.
+
+NIC Components NRCP50J364TRQF  (12 s)
+   RES FLM 360k [TOLERANCE?] 200V 3/4W 5025
+   FLAGGED tolerance: got nothing, key 5%. The datasheet text does not say what tolerance letter "J" means.
+
+NIC Components NRCP06M474TRQF  (7 s)
+   RES FLM 470k [TOLERANCE?] 50V 1/10W 1608
+   FLAGGED tolerance: got nothing, key 20%. The datasheet text does not say what tolerance letter "M" means.
+
+NIC Components NRCP10M222TRQF  (14 s)
+   RES FLM 2k2 [TOLERANCE?] 150V 1/4W 2012
+   FLAGGED tolerance: got nothing, key 20%. The datasheet text does not say what tolerance letter "M" means.
+
+Stackpole RMCF0402FT1K43  (13 s)
+   RES FLM 1k43 1% 50V 1/16W 1005
+
+Stackpole RMCP0402FT191K  (12 s)
+   RES FLM 191k 1% 50V 1/8W 1005
+
+Stackpole RMCF0201JT2K00  (11 s)
+   RES FLM 2k 5% 25V 1/20W 0603
+
+Stackpole RAVF324DFT7K50  (12 s)
+   RES FLM 7k5 1% 200V 1/8W [ARRAY?] SMT
+   FLAGGED array: got nothing, key A-4. The datasheet mentions arrays, but the number of resistors in this part was not found.
+
+Stackpole RAVF102DFT240K  (12 s)
+   RES FLM 240k 1% 25V 1/16W [ARRAY?] SMT
+   FLAGGED array: got nothing, key A-2. The datasheet mentions arrays, but the number of resistors in this part was not found.
+
+Stackpole RAVF328RJT680K  (11 s)
+   RES FLM 680k 5% 25V 1/16W [ARRAY?] 3216
+   FLAGGED array: got nothing, key A-8. The datasheet mentions arrays, but the number of resistors in this part was not found.
+
+field                 correct  flagged    wrong
+type                       18        0        0
+resistance                 17        1        0
+tolerance                  12        5        0
+voltage                    11        6        1
+power                      14        3        1
+size                       12        6        0
+array                       0        6        0
+
+datasheet             correct  flagged    wrong
+tai_rm.pdf                 12        6        0
+tai_cn.pdf                 10       11        0
+kamaya_rmc.pdf             11        4        2
+nic_nrcp.pdf               15        3        0
+stackpole_rcm-rmcp.pdf       18        0        0
+stackpole_ravf.pdf         18        3        0
+
+113 fields: 84 correct, 27 flagged (3 the datasheet does not settle), 2 WRONG
+Filled correctly without help: 74.3%   Unneeded flags on fields that do not apply: 1

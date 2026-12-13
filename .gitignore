@@ -1,0 +1,14 @@
+# Datasheets belong to their manufacturers: never publish them.
+library/
+tests/data/
+*.pdf
+*.csv
+.venv/
+__pycache__/
+.pytest_cache/
+*.zip
+*.log
+.env
+.claude/
+.vscode/
+review/

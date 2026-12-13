@@ -1,0 +1,1136 @@
+[
+ {
+  "part": "RM10BTN9532",
+  "field": "type",
+  "verdict": "correct",
+  "got": "FLM",
+  "status": "ok",
+  "key": "FLM",
+  "how": "The datasheet says \"Thick Film\", which your format writes as FLM."
+ },
+ {
+  "part": "RM10BTN9532",
+  "field": "resistance",
+  "verdict": "correct",
+  "got": "95k3",
+  "status": "ok",
+  "key": "95k3",
+  "how": "\"9532\" is 953 followed by 2 zeros: 95300 Ω."
+ },
+ {
+  "part": "RM10BTN9532",
+  "field": "tolerance",
+  "verdict": "correct",
+  "got": "0.1%",
+  "status": "ok",
+  "key": "0.1%",
+  "how": "Letter \"B\" in the part number means ±0.1%."
+ },
+ {
+  "part": "RM10BTN9532",
+  "field": "voltage",
+  "verdict": "flagged",
+  "got": "",
+  "status": "check",
+  "key": "150V",
+  "how": "The datasheet lists more than one voltage for this part, and the part number does not choose."
+ },
+ {
+  "part": "RM10BTN9532",
+  "field": "power",
+  "verdict": "correct",
+  "got": "1/8W",
+  "status": "ok",
+  "key": "1/8W",
+  "how": "Table row \"RM10\", under \"5. Ratings & Characteristics: / Power Rating at 70°C\"."
+ },
+ {
+  "part": "RM10BTN9532",
+  "field": "array",
+  "verdict": null,
+  "got": "",
+  "status": "na",
+  "key": null,
+  "how": "Left out. Searched all 12 pages for array or network and found neither."
+ },
+ {
+  "part": "RM10BTN9532",
+  "field": "size",
+  "verdict": "flagged",
+  "got": "",
+  "status": "check",
+  "key": "2012",
+  "how": "The size code and the body dimensions could not be matched to one size."
+ },
+ {
+  "part": "RM12DTN4221",
+  "field": "type",
+  "verdict": "correct",
+  "got": "FLM",
+  "status": "ok",
+  "key": "FLM",
+  "how": "The datasheet says \"Thick Film\", which your format writes as FLM."
+ },
+ {
+  "part": "RM12DTN4221",
+  "field": "resistance",
+  "verdict": "correct",
+  "got": "4k22",
+  "status": "ok",
+  "key": "4k22",
+  "how": "\"4221\" is 422 followed by 1 zeros: 4220 Ω."
+ },
+ {
+  "part": "RM12DTN4221",
+  "field": "tolerance",
+  "verdict": "correct",
+  "got": "0.5%",
+  "status": "ok",
+  "key": "0.5%",
+  "how": "Letter \"D\" in the part number means ±0.5%."
+ },
+ {
+  "part": "RM12DTN4221",
+  "field": "voltage",
+  "verdict": "flagged",
+  "got": "",
+  "status": "check",
+  "key": "200V",
+  "how": "The datasheet lists more than one voltage for this part, and the part number does not choose."
+ },
+ {
+  "part": "RM12DTN4221",
+  "field": "power",
+  "verdict": "correct",
+  "got": "1/4W",
+  "status": "ok",
+  "key": "1/4W",
+  "how": "Table row \"RM12\", under \"5. Ratings & Characteristics: / Power Rating at 70°C\"."
+ },
+ {
+  "part": "RM12DTN4221",
+  "field": "array",
+  "verdict": null,
+  "got": "",
+  "status": "na",
+  "key": null,
+  "how": "Left out. Searched all 12 pages for array or network and found neither."
+ },
+ {
+  "part": "RM12DTN4221",
+  "field": "size",
+  "verdict": "flagged",
+  "got": "",
+  "status": "check",
+  "key": "3216",
+  "how": "The size code and the body dimensions could not be matched to one size."
+ },
+ {
+  "part": "RM04DTN84R5",
+  "field": "type",
+  "verdict": "correct",
+  "got": "FLM",
+  "status": "ok",
+  "key": "FLM",
+  "how": "The datasheet says \"Thick Film\", which your format writes as FLM."
+ },
+ {
+  "part": "RM04DTN84R5",
+  "field": "resistance",
+  "verdict": "correct",
+  "got": "84R5",
+  "status": "ok",
+  "key": "84R5",
+  "how": "\"84R5\" in the part number is 84.5 Ω: R marks the decimal point."
+ },
+ {
+  "part": "RM04DTN84R5",
+  "field": "tolerance",
+  "verdict": "correct",
+  "got": "0.5%",
+  "status": "ok",
+  "key": "0.5%",
+  "how": "Letter \"D\" in the part number means ±0.5%."
+ },
+ {
+  "part": "RM04DTN84R5",
+  "field": "voltage",
+  "verdict": "flagged",
+  "got": "",
+  "status": "check",
+  "key": "50V",
+  "how": "The datasheet lists more than one voltage for this part, and the part number does not choose."
+ },
+ {
+  "part": "RM04DTN84R5",
+  "field": "power",
+  "verdict": "correct",
+  "got": "1/16W",
+  "status": "ok",
+  "key": "1/16W",
+  "how": "Table row \"RM04\", under \"5. Ratings & Characteristics: / Power Rating at 70°C\"."
+ },
+ {
+  "part": "RM04DTN84R5",
+  "field": "array",
+  "verdict": null,
+  "got": "",
+  "status": "na",
+  "key": null,
+  "how": "Left out. Searched all 12 pages for array or network and found neither."
+ },
+ {
+  "part": "RM04DTN84R5",
+  "field": "size",
+  "verdict": "flagged",
+  "got": "",
+  "status": "check",
+  "key": "1005",
+  "how": "The size code and the body dimensions could not be matched to one size."
+ },
+ {
+  "part": "CN34FTN1650",
+  "field": "type",
+  "verdict": "correct",
+  "got": "FLM",
+  "status": "ok",
+  "key": "FLM",
+  "how": "The datasheet says \"Thick Film\", which your format writes as FLM."
+ },
+ {
+  "part": "CN34FTN1650",
+  "field": "resistance",
+  "verdict": "correct",
+  "got": "165R",
+  "status": "ok",
+  "key": "165R",
+  "how": "\"1650\" is 165 followed by 0 zeros: 165 Ω."
+ },
+ {
+  "part": "CN34FTN1650",
+  "field": "tolerance",
+  "verdict": "flagged",
+  "got": "",
+  "status": "check",
+  "key": "1%",
+  "how": "More than one letter in the part number could be the tolerance, and nothing settles which."
+ },
+ {
+  "part": "CN34FTN1650",
+  "field": "voltage",
+  "verdict": "flagged",
+  "got": "50V",
+  "status": "check",
+  "key": "50V",
+  "how": "Table row \"CN34\", under \"Ratings & Characteristics : / Max. Working Voltage\". The same rows also hold \"Refer 4.2\", which the tool could not read. Please confirm."
+ },
+ {
+  "part": "CN34FTN1650",
+  "field": "power",
+  "verdict": "flagged",
+  "got": "1/16W",
+  "status": "check",
+  "key": null,
+  "how": "Table row \"CN34\", under \"Ratings & Characteristics : / Power Rating at 70°C\". The datasheet does not say whether this is per resistor or for the whole package."
+ },
+ {
+  "part": "CN34FTN1650",
+  "field": "array",
+  "verdict": "flagged",
+  "got": "",
+  "status": "check",
+  "key": "A-4",
+  "how": "The datasheet mentions arrays, but the number of resistors in this part was not found."
+ },
+ {
+  "part": "CN34FTN1650",
+  "field": "size",
+  "verdict": "correct",
+  "got": "3216",
+  "status": "ok",
+  "key": "3216",
+  "how": "The whole package is 3.2 x 1.6 mm, the standard size 3216."
+ },
+ {
+  "part": "CN22FTN6653",
+  "field": "type",
+  "verdict": "correct",
+  "got": "FLM",
+  "status": "ok",
+  "key": "FLM",
+  "how": "The datasheet says \"Thick Film\", which your format writes as FLM."
+ },
+ {
+  "part": "CN22FTN6653",
+  "field": "resistance",
+  "verdict": "correct",
+  "got": "665k",
+  "status": "ok",
+  "key": "665k",
+  "how": "\"6653\" is 665 followed by 3 zeros: 665000 Ω."
+ },
+ {
+  "part": "CN22FTN6653",
+  "field": "tolerance",
+  "verdict": "flagged",
+  "got": "",
+  "status": "check",
+  "key": "1%",
+  "how": "More than one letter in the part number could be the tolerance, and nothing settles which."
+ },
+ {
+  "part": "CN22FTN6653",
+  "field": "voltage",
+  "verdict": "flagged",
+  "got": "25V",
+  "status": "check",
+  "key": "25V",
+  "how": "Table row \"CN22\", under \"Ratings & Characteristics : / Max. Working Voltage\". The same rows also hold \"Refer 4.2\", which the tool could not read. Please confirm."
+ },
+ {
+  "part": "CN22FTN6653",
+  "field": "power",
+  "verdict": "flagged",
+  "got": "1/16W",
+  "status": "check",
+  "key": null,
+  "how": "Table row \"CN22\", under \"Ratings & Characteristics : / Power Rating at 70°C\". The datasheet does not say whether this is per resistor or for the whole package."
+ },
+ {
+  "part": "CN22FTN6653",
+  "field": "array",
+  "verdict": "flagged",
+  "got": "",
+  "status": "check",
+  "key": "A-2",
+  "how": "The datasheet mentions arrays, but the number of resistors in this part was not found."
+ },
+ {
+  "part": "CN22FTN6653",
+  "field": "size",
+  "verdict": "correct",
+  "got": "SMT",
+  "status": "ok",
+  "key": "SMT",
+  "how": "The whole package is 1 x 1 mm, which is no standard chip size, so your format uses SMT."
+ },
+ {
+  "part": "CN24JTN121",
+  "field": "type",
+  "verdict": "correct",
+  "got": "FLM",
+  "status": "ok",
+  "key": "FLM",
+  "how": "The datasheet says \"Thick Film\", which your format writes as FLM."
+ },
+ {
+  "part": "CN24JTN121",
+  "field": "resistance",
+  "verdict": "correct",
+  "got": "120R",
+  "status": "ok",
+  "key": "120R",
+  "how": "\"121\" is 12 followed by 1 zeros: 120 Ω."
+ },
+ {
+  "part": "CN24JTN121",
+  "field": "tolerance",
+  "verdict": "correct",
+  "got": "5%",
+  "status": "ok",
+  "key": "5%",
+  "how": "Letter \"J\" in the part number means ±5%."
+ },
+ {
+  "part": "CN24JTN121",
+  "field": "voltage",
+  "verdict": "flagged",
+  "got": "25V",
+  "status": "check",
+  "key": "25V",
+  "how": "Table row \"CN24\", under \"Ratings & Characteristics : / Max. Working Voltage\". The same rows also hold \"Refer 4.2\", which the tool could not read. Please confirm."
+ },
+ {
+  "part": "CN24JTN121",
+  "field": "power",
+  "verdict": "flagged",
+  "got": "1/16W",
+  "status": "check",
+  "key": null,
+  "how": "Table row \"CN24\", under \"Ratings & Characteristics : / Power Rating at 70°C\". The datasheet does not say whether this is per resistor or for the whole package."
+ },
+ {
+  "part": "CN24JTN121",
+  "field": "array",
+  "verdict": "flagged",
+  "got": "",
+  "status": "check",
+  "key": "A-4",
+  "how": "The datasheet mentions arrays, but the number of resistors in this part was not found."
+ },
+ {
+  "part": "CN24JTN121",
+  "field": "size",
+  "verdict": "correct",
+  "got": "SMT",
+  "status": "ok",
+  "key": "SMT",
+  "how": "The whole package is 2 x 1 mm, which is no standard chip size, so your format uses SMT."
+ },
+ {
+  "part": "RMC06JPPA",
+  "field": "type",
+  "verdict": "correct",
+  "got": "FLM",
+  "status": "ok",
+  "key": "FLM",
+  "how": "The datasheet says \"THICK FILM\", which your format writes as FLM."
+ },
+ {
+  "part": "RMC06JPPA",
+  "field": "resistance",
+  "verdict": "flagged",
+  "got": "",
+  "status": "missing",
+  "key": "0R",
+  "how": "The resistance code could not be picked out of the part number with certainty."
+ },
+ {
+  "part": "RMC06JPPA",
+  "field": "tolerance",
+  "verdict": "extra flag",
+  "got": "",
+  "status": "missing",
+  "key": null,
+  "how": "The tolerance letter could not be picked out of the part number."
+ },
+ {
+  "part": "RMC06JPPA",
+  "field": "voltage",
+  "verdict": "wrong",
+  "got": "25V",
+  "status": "ok",
+  "key": null,
+  "how": "Table row \"RMC06\", under \"Limiting element voltage (V)\"."
+ },
+ {
+  "part": "RMC06JPPA",
+  "field": "power",
+  "verdict": "wrong",
+  "got": "1/20W",
+  "status": "ok",
+  "key": null,
+  "how": "Table row \"RMC06\", under \"Rated dissipation (W)\"."
+ },
+ {
+  "part": "RMC06JPPA",
+  "field": "array",
+  "verdict": null,
+  "got": "",
+  "status": "na",
+  "key": null,
+  "how": "Left out. Searched all 13 pages for array or network and found neither."
+ },
+ {
+  "part": "RMC06JPPA",
+  "field": "size",
+  "verdict": "flagged",
+  "got": "",
+  "status": "check",
+  "key": "0603",
+  "how": "The size code and the body dimensions could not be matched to one size."
+ },
+ {
+  "part": "RMC63-392GTE",
+  "field": "type",
+  "verdict": "correct",
+  "got": "FLM",
+  "status": "ok",
+  "key": "FLM",
+  "how": "The datasheet says \"THICK FILM\", which your format writes as FLM."
+ },
+ {
+  "part": "RMC63-392GTE",
+  "field": "resistance",
+  "verdict": "correct",
+  "got": "3k9",
+  "status": "ok",
+  "key": "3k9",
+  "how": "\"392\" is 39 followed by 2 zeros: 3900 Ω."
+ },
+ {
+  "part": "RMC63-392GTE",
+  "field": "tolerance",
+  "verdict": "correct",
+  "got": "2%",
+  "status": "ok",
+  "key": "2%",
+  "how": "Letter \"G\" in the part number means ±2%."
+ },
+ {
+  "part": "RMC63-392GTE",
+  "field": "voltage",
+  "verdict": "correct",
+  "got": "200V",
+  "status": "ok",
+  "key": "200V",
+  "how": "Table row \"RMC63\", under \"Limiting element voltage (V)\"."
+ },
+ {
+  "part": "RMC63-392GTE",
+  "field": "power",
+  "verdict": "correct",
+  "got": "1W",
+  "status": "ok",
+  "key": "1W",
+  "how": "Table row \"RMC63\", under \"Rated dissipation (W)\"."
+ },
+ {
+  "part": "RMC63-392GTE",
+  "field": "array",
+  "verdict": null,
+  "got": "",
+  "status": "na",
+  "key": null,
+  "how": "Left out. Searched all 13 pages for array or network and found neither."
+ },
+ {
+  "part": "RMC63-392GTE",
+  "field": "size",
+  "verdict": "flagged",
+  "got": "",
+  "status": "check",
+  "key": "6332",
+  "how": "The size code and the body dimensions could not be matched to one size."
+ },
+ {
+  "part": "RMC50K2261FTE",
+  "field": "type",
+  "verdict": "correct",
+  "got": "FLM",
+  "status": "ok",
+  "key": "FLM",
+  "how": "The datasheet says \"THICK FILM\", which your format writes as FLM."
+ },
+ {
+  "part": "RMC50K2261FTE",
+  "field": "resistance",
+  "verdict": "correct",
+  "got": "2k26",
+  "status": "ok",
+  "key": "2k26",
+  "how": "\"2261\" is 226 followed by 1 zeros: 2260 Ω."
+ },
+ {
+  "part": "RMC50K2261FTE",
+  "field": "tolerance",
+  "verdict": "correct",
+  "got": "1%",
+  "status": "ok",
+  "key": "1%",
+  "how": "Letter \"F\" in the part number means ±1%."
+ },
+ {
+  "part": "RMC50K2261FTE",
+  "field": "voltage",
+  "verdict": "correct",
+  "got": "200V",
+  "status": "ok",
+  "key": "200V",
+  "how": "Table row \"RMC50\", under \"Limiting element voltage (V)\"."
+ },
+ {
+  "part": "RMC50K2261FTE",
+  "field": "power",
+  "verdict": "correct",
+  "got": "3/4W",
+  "status": "ok",
+  "key": "3/4W",
+  "how": "Table row \"RMC50\", under \"Rated dissipation (W)\"."
+ },
+ {
+  "part": "RMC50K2261FTE",
+  "field": "array",
+  "verdict": null,
+  "got": "",
+  "status": "na",
+  "key": null,
+  "how": "Left out. Searched all 13 pages for array or network and found neither."
+ },
+ {
+  "part": "RMC50K2261FTE",
+  "field": "size",
+  "verdict": "flagged",
+  "got": "",
+  "status": "check",
+  "key": "5025",
+  "how": "The size code and the body dimensions could not be matched to one size."
+ },
+ {
+  "part": "NRCP50J364TRQF",
+  "field": "type",
+  "verdict": "correct",
+  "got": "FLM",
+  "status": "ok",
+  "key": "FLM",
+  "how": "The datasheet says \"Thick Film\", which your format writes as FLM."
+ },
+ {
+  "part": "NRCP50J364TRQF",
+  "field": "resistance",
+  "verdict": "correct",
+  "got": "360k",
+  "status": "ok",
+  "key": "360k",
+  "how": "\"364\" is 36 followed by 4 zeros: 360000 Ω."
+ },
+ {
+  "part": "NRCP50J364TRQF",
+  "field": "tolerance",
+  "verdict": "flagged",
+  "got": "",
+  "status": "missing",
+  "key": "5%",
+  "how": "The datasheet text does not say what tolerance letter \"J\" means."
+ },
+ {
+  "part": "NRCP50J364TRQF",
+  "field": "voltage",
+  "verdict": "correct",
+  "got": "200V",
+  "status": "ok",
+  "key": "200V",
+  "how": "Table row \"NRCP50\", under \"Max. *1 Working Voltage\"."
+ },
+ {
+  "part": "NRCP50J364TRQF",
+  "field": "power",
+  "verdict": "correct",
+  "got": "3/4W",
+  "status": "ok",
+  "key": "3/4W",
+  "how": "Table row \"NRCP50\", under \"Power Rating at 70°C\"."
+ },
+ {
+  "part": "NRCP50J364TRQF",
+  "field": "array",
+  "verdict": null,
+  "got": "",
+  "status": "na",
+  "key": null,
+  "how": "Left out. Searched all 3 pages for array or network and found neither."
+ },
+ {
+  "part": "NRCP50J364TRQF",
+  "field": "size",
+  "verdict": "correct",
+  "got": "5025",
+  "status": "ok",
+  "key": "5025",
+  "how": "The size code and the body, 5 x 2.5 mm, both give metric size 5025."
+ },
+ {
+  "part": "NRCP06M474TRQF",
+  "field": "type",
+  "verdict": "correct",
+  "got": "FLM",
+  "status": "ok",
+  "key": "FLM",
+  "how": "The datasheet says \"Thick Film\", which your format writes as FLM."
+ },
+ {
+  "part": "NRCP06M474TRQF",
+  "field": "resistance",
+  "verdict": "correct",
+  "got": "470k",
+  "status": "ok",
+  "key": "470k",
+  "how": "\"474\" is 47 followed by 4 zeros: 470000 Ω."
+ },
+ {
+  "part": "NRCP06M474TRQF",
+  "field": "tolerance",
+  "verdict": "flagged",
+  "got": "",
+  "status": "missing",
+  "key": "20%",
+  "how": "The datasheet text does not say what tolerance letter \"M\" means."
+ },
+ {
+  "part": "NRCP06M474TRQF",
+  "field": "voltage",
+  "verdict": "correct",
+  "got": "50V",
+  "status": "ok",
+  "key": "50V",
+  "how": "Table row \"NRCP06\", under \"Max. *1 Working Voltage\"."
+ },
+ {
+  "part": "NRCP06M474TRQF",
+  "field": "power",
+  "verdict": "correct",
+  "got": "1/10W",
+  "status": "ok",
+  "key": "1/10W",
+  "how": "Table row \"NRCP06\", under \"Power Rating at 70°C\"."
+ },
+ {
+  "part": "NRCP06M474TRQF",
+  "field": "array",
+  "verdict": null,
+  "got": "",
+  "status": "na",
+  "key": null,
+  "how": "Left out. Searched all 3 pages for array or network and found neither."
+ },
+ {
+  "part": "NRCP06M474TRQF",
+  "field": "size",
+  "verdict": "correct",
+  "got": "1608",
+  "status": "ok",
+  "key": "1608",
+  "how": "The size code and the body, 1.6 x 0.8 mm, both give metric size 1608."
+ },
+ {
+  "part": "NRCP10M222TRQF",
+  "field": "type",
+  "verdict": "correct",
+  "got": "FLM",
+  "status": "ok",
+  "key": "FLM",
+  "how": "The datasheet says \"Thick Film\", which your format writes as FLM."
+ },
+ {
+  "part": "NRCP10M222TRQF",
+  "field": "resistance",
+  "verdict": "correct",
+  "got": "2k2",
+  "status": "ok",
+  "key": "2k2",
+  "how": "\"222\" is 22 followed by 2 zeros: 2200 Ω."
+ },
+ {
+  "part": "NRCP10M222TRQF",
+  "field": "tolerance",
+  "verdict": "flagged",
+  "got": "",
+  "status": "missing",
+  "key": "20%",
+  "how": "The datasheet text does not say what tolerance letter \"M\" means."
+ },
+ {
+  "part": "NRCP10M222TRQF",
+  "field": "voltage",
+  "verdict": "correct",
+  "got": "150V",
+  "status": "ok",
+  "key": "150V",
+  "how": "Table row \"NRCP10\", under \"Max. *1 Working Voltage\"."
+ },
+ {
+  "part": "NRCP10M222TRQF",
+  "field": "power",
+  "verdict": "correct",
+  "got": "1/4W",
+  "status": "ok",
+  "key": "1/4W",
+  "how": "Table row \"NRCP10\", under \"Power Rating at 70°C\"."
+ },
+ {
+  "part": "NRCP10M222TRQF",
+  "field": "array",
+  "verdict": null,
+  "got": "",
+  "status": "na",
+  "key": null,
+  "how": "Left out. Searched all 3 pages for array or network and found neither."
+ },
+ {
+  "part": "NRCP10M222TRQF",
+  "field": "size",
+  "verdict": "correct",
+  "got": "2012",
+  "status": "ok",
+  "key": "2012",
+  "how": "The size code and the body, 2 x 1.25 mm, both give metric size 2012."
+ },
+ {
+  "part": "RMCF0402FT1K43",
+  "field": "type",
+  "verdict": "correct",
+  "got": "FLM",
+  "status": "ok",
+  "key": "FLM",
+  "how": "The datasheet says \"Thick Film\", which your format writes as FLM."
+ },
+ {
+  "part": "RMCF0402FT1K43",
+  "field": "resistance",
+  "verdict": "correct",
+  "got": "1k43",
+  "status": "ok",
+  "key": "1k43",
+  "how": "\"1K43\" in the part number is 1430 Ω: K marks the decimal point."
+ },
+ {
+  "part": "RMCF0402FT1K43",
+  "field": "tolerance",
+  "verdict": "correct",
+  "got": "1%",
+  "status": "ok",
+  "key": "1%",
+  "how": "Letter \"F\" in the part number means ±1%."
+ },
+ {
+  "part": "RMCF0402FT1K43",
+  "field": "voltage",
+  "verdict": "correct",
+  "got": "50V",
+  "status": "ok",
+  "key": "50V",
+  "how": "Table row \"RMCF0402\", under \"Electrical Specifications - RMCF / Max. Working Voltage (V) (1)\"."
+ },
+ {
+  "part": "RMCF0402FT1K43",
+  "field": "power",
+  "verdict": "correct",
+  "got": "1/16W",
+  "status": "ok",
+  "key": "1/16W",
+  "how": "Table row \"RMCF0402\", under \"Electrical Specifications - RMCF / Power Rating (W) @ 70oC\"."
+ },
+ {
+  "part": "RMCF0402FT1K43",
+  "field": "array",
+  "verdict": null,
+  "got": "",
+  "status": "na",
+  "key": null,
+  "how": "Left out. Searched all 15 pages for array or network and found neither."
+ },
+ {
+  "part": "RMCF0402FT1K43",
+  "field": "size",
+  "verdict": "correct",
+  "got": "1005",
+  "status": "ok",
+  "key": "1005",
+  "how": "The size code and the body, 1 x 0.5 mm, both give metric size 1005."
+ },
+ {
+  "part": "RMCP0402FT191K",
+  "field": "type",
+  "verdict": "correct",
+  "got": "FLM",
+  "status": "ok",
+  "key": "FLM",
+  "how": "The datasheet says \"Thick Film\", which your format writes as FLM."
+ },
+ {
+  "part": "RMCP0402FT191K",
+  "field": "resistance",
+  "verdict": "correct",
+  "got": "191k",
+  "status": "ok",
+  "key": "191k",
+  "how": "\"191K\" in the part number is 191000 Ω: K marks the decimal point."
+ },
+ {
+  "part": "RMCP0402FT191K",
+  "field": "tolerance",
+  "verdict": "correct",
+  "got": "1%",
+  "status": "ok",
+  "key": "1%",
+  "how": "Letter \"F\" in the part number means ±1%."
+ },
+ {
+  "part": "RMCP0402FT191K",
+  "field": "voltage",
+  "verdict": "correct",
+  "got": "50V",
+  "status": "ok",
+  "key": "50V",
+  "how": "Table row \"RMCP0402\", under \"Electrical Specifications - RMCP / Max. Working Voltage (V) (1)\"."
+ },
+ {
+  "part": "RMCP0402FT191K",
+  "field": "power",
+  "verdict": "correct",
+  "got": "1/8W",
+  "status": "ok",
+  "key": "1/8W",
+  "how": "Table row \"RMCP0402\", under \"Electrical Specifications - RMCP / Power Rating (W) @ 70oC\"."
+ },
+ {
+  "part": "RMCP0402FT191K",
+  "field": "array",
+  "verdict": null,
+  "got": "",
+  "status": "na",
+  "key": null,
+  "how": "Left out. Searched all 15 pages for array or network and found neither."
+ },
+ {
+  "part": "RMCP0402FT191K",
+  "field": "size",
+  "verdict": "correct",
+  "got": "1005",
+  "status": "ok",
+  "key": "1005",
+  "how": "The size code and the body, 1 x 0.5 mm, both give metric size 1005."
+ },
+ {
+  "part": "RMCF0201JT2K00",
+  "field": "type",
+  "verdict": "correct",
+  "got": "FLM",
+  "status": "ok",
+  "key": "FLM",
+  "how": "The datasheet says \"Thick Film\", which your format writes as FLM."
+ },
+ {
+  "part": "RMCF0201JT2K00",
+  "field": "resistance",
+  "verdict": "correct",
+  "got": "2k",
+  "status": "ok",
+  "key": "2k",
+  "how": "\"2K00\" in the part number is 2000 Ω: K marks the decimal point."
+ },
+ {
+  "part": "RMCF0201JT2K00",
+  "field": "tolerance",
+  "verdict": "correct",
+  "got": "5%",
+  "status": "ok",
+  "key": "5%",
+  "how": "Letter \"J\" in the part number means ±5%."
+ },
+ {
+  "part": "RMCF0201JT2K00",
+  "field": "voltage",
+  "verdict": "correct",
+  "got": "25V",
+  "status": "ok",
+  "key": "25V",
+  "how": "Table row \"RMCF0201\", under \"Electrical Specifications - RMCF / Max. Working Voltage (V) (1)\"."
+ },
+ {
+  "part": "RMCF0201JT2K00",
+  "field": "power",
+  "verdict": "correct",
+  "got": "1/20W",
+  "status": "ok",
+  "key": "1/20W",
+  "how": "Table row \"RMCF0201\", under \"Electrical Specifications - RMCF / Power Rating (W) @ 70oC\"."
+ },
+ {
+  "part": "RMCF0201JT2K00",
+  "field": "array",
+  "verdict": null,
+  "got": "",
+  "status": "na",
+  "key": null,
+  "how": "Left out. Searched all 15 pages for array or network and found neither."
+ },
+ {
+  "part": "RMCF0201JT2K00",
+  "field": "size",
+  "verdict": "correct",
+  "got": "0603",
+  "status": "ok",
+  "key": "0603",
+  "how": "The size code and the body, 0.6 x 0.3 mm, both give metric size 0603."
+ },
+ {
+  "part": "RAVF324DFT7K50",
+  "field": "type",
+  "verdict": "correct",
+  "got": "FLM",
+  "status": "ok",
+  "key": "FLM",
+  "how": "The datasheet says \"Thick Film\", which your format writes as FLM."
+ },
+ {
+  "part": "RAVF324DFT7K50",
+  "field": "resistance",
+  "verdict": "correct",
+  "got": "7k5",
+  "status": "ok",
+  "key": "7k5",
+  "how": "\"7K50\" in the part number is 7500 Ω: K marks the decimal point."
+ },
+ {
+  "part": "RAVF324DFT7K50",
+  "field": "tolerance",
+  "verdict": "correct",
+  "got": "1%",
+  "status": "ok",
+  "key": "1%",
+  "how": "Letter \"F\" in the part number means ±1%. The datasheet's list of codes explains every character: RAVF = Convex Termination, 324D = 0.125, F = 1%, T = 162D, 164D 328N, 328R."
+ },
+ {
+  "part": "RAVF324DFT7K50",
+  "field": "voltage",
+  "verdict": "correct",
+  "got": "200V",
+  "status": "ok",
+  "key": "200V",
+  "how": "Table row \"RAVF324D\", under \"Electrical Specifications / Maximum Working Voltage (V)(1)\"."
+ },
+ {
+  "part": "RAVF324DFT7K50",
+  "field": "power",
+  "verdict": "correct",
+  "got": "1/8W",
+  "status": "ok",
+  "key": "1/8W",
+  "how": "Table row \"RAVF324D\", under \"Electrical Specifications / Power Rating (W) (per element) @ 70oC\"."
+ },
+ {
+  "part": "RAVF324DFT7K50",
+  "field": "array",
+  "verdict": "flagged",
+  "got": "",
+  "status": "check",
+  "key": "A-4",
+  "how": "The datasheet mentions arrays, but the number of resistors in this part was not found."
+ },
+ {
+  "part": "RAVF324DFT7K50",
+  "field": "size",
+  "verdict": "correct",
+  "got": "SMT",
+  "status": "ok",
+  "key": "SMT",
+  "how": "The whole package is 5.1 x 3.1 mm, which is no standard chip size, so your format uses SMT."
+ },
+ {
+  "part": "RAVF102DFT240K",
+  "field": "type",
+  "verdict": "correct",
+  "got": "FLM",
+  "status": "ok",
+  "key": "FLM",
+  "how": "The datasheet says \"Thick Film\", which your format writes as FLM."
+ },
+ {
+  "part": "RAVF102DFT240K",
+  "field": "resistance",
+  "verdict": "correct",
+  "got": "240k",
+  "status": "ok",
+  "key": "240k",
+  "how": "\"240K\" in the part number is 240000 Ω: K marks the decimal point."
+ },
+ {
+  "part": "RAVF102DFT240K",
+  "field": "tolerance",
+  "verdict": "correct",
+  "got": "1%",
+  "status": "ok",
+  "key": "1%",
+  "how": "Letter \"F\" in the part number means ±1%. The datasheet's list of codes explains every character: RAVF = Convex Termination, 102D = 0.063, F = 1%, T = 162D, 164D 328N, 328R."
+ },
+ {
+  "part": "RAVF102DFT240K",
+  "field": "voltage",
+  "verdict": "correct",
+  "got": "25V",
+  "status": "ok",
+  "key": "25V",
+  "how": "Table row \"RAVF102D\", under \"Electrical Specifications / Maximum Working Voltage (V)(1)\"."
+ },
+ {
+  "part": "RAVF102DFT240K",
+  "field": "power",
+  "verdict": "correct",
+  "got": "1/16W",
+  "status": "ok",
+  "key": "1/16W",
+  "how": "Table row \"RAVF102D\", under \"Electrical Specifications / Power Rating (W) (per element) @ 70oC\"."
+ },
+ {
+  "part": "RAVF102DFT240K",
+  "field": "array",
+  "verdict": "flagged",
+  "got": "",
+  "status": "check",
+  "key": "A-2",
+  "how": "The datasheet mentions arrays, but the number of resistors in this part was not found."
+ },
+ {
+  "part": "RAVF102DFT240K",
+  "field": "size",
+  "verdict": "correct",
+  "got": "SMT",
+  "status": "ok",
+  "key": "SMT",
+  "how": "The whole package is 1 x 1 mm, which is no standard chip size, so your format uses SMT."
+ },
+ {
+  "part": "RAVF328RJT680K",
+  "field": "type",
+  "verdict": "correct",
+  "got": "FLM",
+  "status": "ok",
+  "key": "FLM",
+  "how": "The datasheet says \"Thick Film\", which your format writes as FLM."
+ },
+ {
+  "part": "RAVF328RJT680K",
+  "field": "resistance",
+  "verdict": "correct",
+  "got": "680k",
+  "status": "ok",
+  "key": "680k",
+  "how": "\"680K\" in the part number is 680000 Ω: K marks the decimal point."
+ },
+ {
+  "part": "RAVF328RJT680K",
+  "field": "tolerance",
+  "verdict": "correct",
+  "got": "5%",
+  "status": "ok",
+  "key": "5%",
+  "how": "Letter \"J\" in the part number means ±5%. The datasheet's list of codes explains every character: RAVF = Convex Termination, 328R = 0.063, J = 5%, T = 162D, 164D 328N, 328R."
+ },
+ {
+  "part": "RAVF328RJT680K",
+  "field": "voltage",
+  "verdict": "correct",
+  "got": "25V",
+  "status": "ok",
+  "key": "25V",
+  "how": "Table row \"RAVF328R\", under \"Electrical Specifications / Maximum Working Voltage (V)(1)\"."
+ },
+ {
+  "part": "RAVF328RJT680K",
+  "field": "power",
+  "verdict": "correct",
+  "got": "1/16W",
+  "status": "ok",
+  "key": "1/16W",
+  "how": "Table row \"RAVF328R\", under \"Electrical Specifications / Power Rating (W) (per element) @ 70oC\"."
+ },
+ {
+  "part": "RAVF328RJT680K",
+  "field": "array",
+  "verdict": "flagged",
+  "got": "",
+  "status": "check",
+  "key": "A-8",
+  "how": "The datasheet mentions arrays, but the number of resistors in this part was not found."
+ },
+ {
+  "part": "RAVF328RJT680K",
+  "field": "size",
+  "verdict": "correct",
+  "got": "3216",
+  "status": "ok",
+  "key": "3216",
+  "how": "The whole package is 3.2 x 1.6 mm, the standard size 3216."
+ }
+]

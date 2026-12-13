@@ -1,0 +1,1438 @@
+{
+ "status": "Second exam. Written by Claude 2026-12-13 after the freeze, before the reader was run on these sheets. Part numbers drawn at random by exam_2_draw.py. Checked by the owner 2026-12-13.",
+ "parts": [
+  {
+   "datasheet": "tai_rm.pdf",
+   "manufacturer": "TA-I",
+   "part_number": "RM10BTN9532",
+   "fields": {
+    "type": {
+     "value": "FLM",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "Thick Film Chip Resistors"
+      }
+     ]
+    },
+    "resistance": {
+     "value": "95k3",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "1540 = 154Ω"
+      }
+     ]
+    },
+    "tolerance": {
+     "value": "0.1%",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "B - ±0.1%"
+      }
+     ]
+    },
+    "voltage": {
+     "value": "150V",
+     "evidence": [
+      {
+       "page": 3,
+       "quote": "150V",
+       "row": "RM10",
+       "col": "Working"
+      }
+     ]
+    },
+    "power": {
+     "value": "1/8W",
+     "evidence": [
+      {
+       "page": 3,
+       "quote": "1/8W",
+       "row": "RM10",
+       "col": "at 70℃"
+      }
+     ]
+    },
+    "array": {
+     "expect": "absent"
+    },
+    "size": {
+     "value": "2012",
+     "evidence": [
+      {
+       "page": 2,
+       "quote": "2.00±0.10",
+       "row": "RM10",
+       "col": "L"
+      },
+      {
+       "page": 2,
+       "quote": "1.25±0.10",
+       "row": "RM10",
+       "col": "W"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "datasheet": "tai_rm.pdf",
+   "manufacturer": "TA-I",
+   "part_number": "RM12DTN4221",
+   "fields": {
+    "type": {
+     "value": "FLM",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "Thick Film Chip Resistors"
+      }
+     ]
+    },
+    "resistance": {
+     "value": "4k22",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "1540 = 154Ω"
+      }
+     ]
+    },
+    "tolerance": {
+     "value": "0.5%",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "D - ±0.5%"
+      }
+     ]
+    },
+    "voltage": {
+     "value": "200V",
+     "evidence": [
+      {
+       "page": 3,
+       "quote": "200V",
+       "row": "RM12",
+       "col": "Working"
+      }
+     ]
+    },
+    "power": {
+     "value": "1/4W",
+     "evidence": [
+      {
+       "page": 3,
+       "quote": "1/4W",
+       "row": "RM12",
+       "col": "at 70℃"
+      }
+     ]
+    },
+    "array": {
+     "expect": "absent"
+    },
+    "size": {
+     "value": "3216",
+     "evidence": [
+      {
+       "page": 2,
+       "quote": "3.10±0.10",
+       "row": "RM12",
+       "col": "L"
+      },
+      {
+       "page": 2,
+       "quote": "1.55±0.10",
+       "row": "RM12",
+       "col": "W"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "datasheet": "tai_rm.pdf",
+   "manufacturer": "TA-I",
+   "part_number": "RM04DTN84R5",
+   "fields": {
+    "type": {
+     "value": "FLM",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "Thick Film Chip Resistors"
+      }
+     ]
+    },
+    "resistance": {
+     "value": "84R5",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "43R2 = 43.2Ω"
+      }
+     ]
+    },
+    "tolerance": {
+     "value": "0.5%",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "D - ±0.5%"
+      }
+     ]
+    },
+    "voltage": {
+     "value": "50V",
+     "evidence": [
+      {
+       "page": 3,
+       "quote": "50V",
+       "row": "RM04",
+       "col": "Working"
+      }
+     ]
+    },
+    "power": {
+     "value": "1/16W",
+     "evidence": [
+      {
+       "page": 3,
+       "quote": "1/16W",
+       "row": "RM04",
+       "col": "at 70℃"
+      }
+     ]
+    },
+    "array": {
+     "expect": "absent"
+    },
+    "size": {
+     "value": "1005",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "04-0402(1005)"
+      },
+      {
+       "page": 2,
+       "quote": "0.50±0.05",
+       "row": "RM04",
+       "col": "W"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "datasheet": "tai_cn.pdf",
+   "manufacturer": "TA-I",
+   "part_number": "CN34FTN1650",
+   "fields": {
+    "type": {
+     "value": "FLM",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "Thick Film Chip Resistor Arrays"
+      }
+     ]
+    },
+    "resistance": {
+     "value": "165R",
+     "evidence": [
+      {
+       "page": 2,
+       "quote": "1540 = 154Ω"
+      }
+     ]
+    },
+    "tolerance": {
+     "value": "1%",
+     "evidence": [
+      {
+       "page": 2,
+       "quote": "F-±1%"
+      }
+     ]
+    },
+    "voltage": {
+     "value": "50V",
+     "evidence": [
+      {
+       "page": 3,
+       "quote": "50V",
+       "row": "CN34",
+       "col": "Working"
+      }
+     ]
+    },
+    "power": {
+     "value": null,
+     "expect": "flag",
+     "why": "1/16 W is listed, but the page does not say if it is per resistor or for the package.",
+     "evidence": [
+      {
+       "page": 3,
+       "quote": "1/16W",
+       "row": "CN34",
+       "col": "at 70℃"
+      }
+     ]
+    },
+    "array": {
+     "value": "A-4",
+     "evidence": [
+      {
+       "page": 2,
+       "quote": "34-0603*4"
+      }
+     ]
+    },
+    "size": {
+     "value": "3216",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "3.2 ± 0.2",
+       "row": "CN34",
+       "col": "L"
+      },
+      {
+       "page": 1,
+       "quote": "1.6 ± 0.15",
+       "row": "CN34",
+       "col": "W"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "datasheet": "tai_cn.pdf",
+   "manufacturer": "TA-I",
+   "part_number": "CN22FTN6653",
+   "fields": {
+    "type": {
+     "value": "FLM",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "Thick Film Chip Resistor Arrays"
+      }
+     ]
+    },
+    "resistance": {
+     "value": "665k",
+     "evidence": [
+      {
+       "page": 2,
+       "quote": "1540 = 154Ω"
+      }
+     ]
+    },
+    "tolerance": {
+     "value": "1%",
+     "evidence": [
+      {
+       "page": 2,
+       "quote": "F-±1%"
+      }
+     ]
+    },
+    "voltage": {
+     "value": "25V",
+     "evidence": [
+      {
+       "page": 3,
+       "quote": "25V",
+       "row": "CN22",
+       "col": "Working"
+      }
+     ]
+    },
+    "power": {
+     "value": null,
+     "expect": "flag",
+     "why": "1/16 W is listed, but the page does not say if it is per resistor or for the package.",
+     "evidence": [
+      {
+       "page": 3,
+       "quote": "1/16W",
+       "row": "CN22",
+       "col": "at 70℃"
+      }
+     ]
+    },
+    "array": {
+     "value": "A-2",
+     "evidence": [
+      {
+       "page": 2,
+       "quote": "22-0402*2"
+      }
+     ]
+    },
+    "size": {
+     "value": "SMT",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "1.0 ± 0.1",
+       "row": "CN22",
+       "col": "L"
+      },
+      {
+       "page": 1,
+       "quote": "1.0 ± 0.1",
+       "row": "CN22",
+       "col": "W"
+      }
+     ],
+     "why": "The whole package is 1.0 x 1.0 mm, which is no standard chip size."
+    }
+   }
+  },
+  {
+   "datasheet": "tai_cn.pdf",
+   "manufacturer": "TA-I",
+   "part_number": "CN24JTN121",
+   "fields": {
+    "type": {
+     "value": "FLM",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "Thick Film Chip Resistor Arrays"
+      }
+     ]
+    },
+    "resistance": {
+     "value": "120R",
+     "evidence": [
+      {
+       "page": 2,
+       "quote": "103 = 10KΩ"
+      }
+     ]
+    },
+    "tolerance": {
+     "value": "5%",
+     "evidence": [
+      {
+       "page": 2,
+       "quote": "J-±5%"
+      }
+     ]
+    },
+    "voltage": {
+     "value": "25V",
+     "evidence": [
+      {
+       "page": 3,
+       "quote": "25V",
+       "row": "CN24",
+       "col": "Working"
+      }
+     ]
+    },
+    "power": {
+     "value": null,
+     "expect": "flag",
+     "why": "1/16 W is listed, but the page does not say if it is per resistor or for the package.",
+     "evidence": [
+      {
+       "page": 3,
+       "quote": "1/16W",
+       "row": "CN24",
+       "col": "at 70℃"
+      }
+     ]
+    },
+    "array": {
+     "value": "A-4",
+     "evidence": [
+      {
+       "page": 2,
+       "quote": "24-0402*4"
+      }
+     ]
+    },
+    "size": {
+     "value": "SMT",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "2.0 ± 0.1",
+       "row": "CN24",
+       "col": "L"
+      },
+      {
+       "page": 1,
+       "quote": "1.0 ± 0.1",
+       "row": "CN24",
+       "col": "W"
+      }
+     ],
+     "why": "The whole package is 2.0 x 1.0 mm, which is no standard chip size."
+    }
+   }
+  },
+  {
+   "datasheet": "kamaya_rmc.pdf",
+   "manufacturer": "Kamaya",
+   "part_number": "RMC06JPPA",
+   "fields": {
+    "type": {
+     "value": "FLM",
+     "evidence": [
+      {
+       "page": 2,
+       "quote": "FIXED THICK FILM CHIP RESISTORS"
+      }
+     ]
+    },
+    "resistance": {
+     "value": "0R",
+     "evidence": [
+      {
+       "page": 2,
+       "quote": "Chip jumper",
+       "row": "JP"
+      }
+     ]
+    },
+    "tolerance": {
+     "expect": "absent"
+    },
+    "voltage": {
+     "expect": "absent"
+    },
+    "power": {
+     "expect": "absent"
+    },
+    "array": {
+     "expect": "absent"
+    },
+    "size": {
+     "value": "0603",
+     "evidence": [
+      {
+       "page": 6,
+       "quote": "0.6±0.03",
+       "row": "RMC06",
+       "col": "L"
+      },
+      {
+       "page": 6,
+       "quote": "0.3±0.03",
+       "row": "RMC06",
+       "col": "W"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "datasheet": "kamaya_rmc.pdf",
+   "manufacturer": "Kamaya",
+   "part_number": "RMC63-392GTE",
+   "fields": {
+    "type": {
+     "value": "FLM",
+     "evidence": [
+      {
+       "page": 2,
+       "quote": "FIXED THICK FILM CHIP RESISTORS"
+      }
+     ]
+    },
+    "resistance": {
+     "value": "3k9",
+     "evidence": [
+      {
+       "page": 2,
+       "quote": "123--> 12kΩ"
+      }
+     ]
+    },
+    "tolerance": {
+     "value": "2%",
+     "evidence": [
+      {
+       "page": 2,
+       "quote": "±2%",
+       "row": "G"
+      }
+     ]
+    },
+    "voltage": {
+     "value": "200V",
+     "evidence": [
+      {
+       "page": 4,
+       "quote": "200",
+       "row": "RMC63",
+       "col": "Limiting element"
+      }
+     ]
+    },
+    "power": {
+     "value": "1W",
+     "evidence": [
+      {
+       "page": 4,
+       "quote": "1.0",
+       "row": "RMC63",
+       "col": "dissipation"
+      }
+     ]
+    },
+    "array": {
+     "expect": "absent"
+    },
+    "size": {
+     "value": "6332",
+     "evidence": [
+      {
+       "page": 6,
+       "quote": "6.3±0.15",
+       "row": "RMC63",
+       "col": "L"
+      },
+      {
+       "page": 6,
+       "quote": "3.2±0.15",
+       "row": "RMC63",
+       "col": "W"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "datasheet": "kamaya_rmc.pdf",
+   "manufacturer": "Kamaya",
+   "part_number": "RMC50K2261FTE",
+   "fields": {
+    "type": {
+     "value": "FLM",
+     "evidence": [
+      {
+       "page": 2,
+       "quote": "FIXED THICK FILM CHIP RESISTORS"
+      }
+     ]
+    },
+    "resistance": {
+     "value": "2k26",
+     "evidence": [
+      {
+       "page": 2,
+       "quote": "1022--> 10.2kΩ"
+      }
+     ]
+    },
+    "tolerance": {
+     "value": "1%",
+     "evidence": [
+      {
+       "page": 2,
+       "quote": "±1%",
+       "row": "F"
+      }
+     ]
+    },
+    "voltage": {
+     "value": "200V",
+     "evidence": [
+      {
+       "page": 4,
+       "quote": "200",
+       "row": "RMC50",
+       "col": "Limiting element"
+      }
+     ]
+    },
+    "power": {
+     "value": "3/4W",
+     "evidence": [
+      {
+       "page": 4,
+       "quote": "0.75",
+       "row": "RMC50",
+       "col": "dissipation"
+      }
+     ]
+    },
+    "array": {
+     "expect": "absent"
+    },
+    "size": {
+     "value": "5025",
+     "evidence": [
+      {
+       "page": 6,
+       "quote": "5.0±0.15",
+       "row": "RMC50",
+       "col": "L"
+      },
+      {
+       "page": 6,
+       "quote": "2.5±0.15",
+       "row": "RMC50",
+       "col": "W"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "datasheet": "nic_nrcp.pdf",
+   "manufacturer": "NIC Components",
+   "part_number": "NRCP50J364TRQF",
+   "fields": {
+    "type": {
+     "value": "FLM",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "High Voltage Thick Film Chip Resistor"
+      }
+     ]
+    },
+    "resistance": {
+     "value": "360k",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "3rd digit is the multiplier"
+      }
+     ]
+    },
+    "tolerance": {
+     "value": "5%",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "J=5%"
+      }
+     ]
+    },
+    "voltage": {
+     "value": "200V",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "200",
+       "row": "NRCP50",
+       "col": "Working"
+      }
+     ]
+    },
+    "power": {
+     "value": "3/4W",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "3/4W",
+       "row": "NRCP50",
+       "col": "at 70°C"
+      }
+     ]
+    },
+    "array": {
+     "expect": "absent"
+    },
+    "size": {
+     "value": "5025",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "5.00 ± 0.20",
+       "row": "NRCP50",
+       "col": "L"
+      },
+      {
+       "page": 1,
+       "quote": "2.50 ± 0.15",
+       "row": "NRCP50",
+       "col": "W"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "datasheet": "nic_nrcp.pdf",
+   "manufacturer": "NIC Components",
+   "part_number": "NRCP06M474TRQF",
+   "fields": {
+    "type": {
+     "value": "FLM",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "High Voltage Thick Film Chip Resistor"
+      }
+     ]
+    },
+    "resistance": {
+     "value": "470k",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "3rd digit is the multiplier"
+      }
+     ]
+    },
+    "tolerance": {
+     "value": "20%",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "M=20%"
+      }
+     ]
+    },
+    "voltage": {
+     "value": "50V",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "50",
+       "row": "NRCP06",
+       "col": "Working"
+      }
+     ]
+    },
+    "power": {
+     "value": "1/10W",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "1/10W",
+       "row": "NRCP06",
+       "col": "at 70°C"
+      }
+     ]
+    },
+    "array": {
+     "expect": "absent"
+    },
+    "size": {
+     "value": "1608",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "1.60 ± 0.15",
+       "row": "NRCP06",
+       "col": "L"
+      },
+      {
+       "page": 1,
+       "quote": "0.80 ± 0.15",
+       "row": "NRCP06",
+       "col": "W"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "datasheet": "nic_nrcp.pdf",
+   "manufacturer": "NIC Components",
+   "part_number": "NRCP10M222TRQF",
+   "fields": {
+    "type": {
+     "value": "FLM",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "High Voltage Thick Film Chip Resistor"
+      }
+     ]
+    },
+    "resistance": {
+     "value": "2k2",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "3rd digit is the multiplier"
+      }
+     ]
+    },
+    "tolerance": {
+     "value": "20%",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "M=20%"
+      }
+     ]
+    },
+    "voltage": {
+     "value": "150V",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "150",
+       "row": "NRCP10",
+       "col": "Working"
+      }
+     ]
+    },
+    "power": {
+     "value": "1/4W",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "1/4W",
+       "row": "NRCP10",
+       "col": "at 70°C"
+      }
+     ]
+    },
+    "array": {
+     "expect": "absent"
+    },
+    "size": {
+     "value": "2012",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "2.00 ± 0.20",
+       "row": "NRCP10",
+       "col": "L"
+      },
+      {
+       "page": 1,
+       "quote": "1.25 ± 0.10",
+       "row": "NRCP10",
+       "col": "W"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "datasheet": "stackpole_rcm-rmcp.pdf",
+   "manufacturer": "Stackpole",
+   "part_number": "RMCF0402FT1K43",
+   "fields": {
+    "type": {
+     "value": "FLM",
+     "evidence": [
+      {
+       "page": 14,
+       "quote": "General Purpose Thick Film",
+       "row": "RMCF"
+      }
+     ]
+    },
+    "resistance": {
+     "value": "1k43",
+     "evidence": [
+      {
+       "page": 15,
+       "quote": "Four characters with the"
+      },
+      {
+       "page": 15,
+       "quote": "10.0 Kohm = 10K0"
+      }
+     ]
+    },
+    "tolerance": {
+     "value": "1%",
+     "evidence": [
+      {
+       "page": 15,
+       "quote": "1%",
+       "row": "F",
+       "col": "Tol"
+      }
+     ]
+    },
+    "voltage": {
+     "value": "50V",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "50",
+       "row": "RMCF0402",
+       "col": "Working"
+      }
+     ]
+    },
+    "power": {
+     "value": "1/16W",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "0.063",
+       "row": "RMCF0402",
+       "col": "Power Rating"
+      }
+     ]
+    },
+    "array": {
+     "expect": "absent"
+    },
+    "size": {
+     "value": "1005",
+     "evidence": [
+      {
+       "page": 3,
+       "quote": "1.00 ± 0.10",
+       "row": "RMCF0402",
+       "col": "Body Length"
+      },
+      {
+       "page": 3,
+       "quote": "0.50 ± 0.05",
+       "row": "RMCF0402",
+       "col": "Body Width"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "datasheet": "stackpole_rcm-rmcp.pdf",
+   "manufacturer": "Stackpole",
+   "part_number": "RMCP0402FT191K",
+   "fields": {
+    "type": {
+     "value": "FLM",
+     "evidence": [
+      {
+       "page": 14,
+       "quote": "General Purpose Thick Film",
+       "row": "RMCP"
+      }
+     ]
+    },
+    "resistance": {
+     "value": "191k",
+     "evidence": [
+      {
+       "page": 15,
+       "quote": "Four characters with the"
+      },
+      {
+       "page": 15,
+       "quote": "10 Kohm = 10K0"
+      }
+     ]
+    },
+    "tolerance": {
+     "value": "1%",
+     "evidence": [
+      {
+       "page": 15,
+       "quote": "1%",
+       "row": "F",
+       "col": "Tol"
+      }
+     ],
+     "why": "The highlight is in the RMCF table. The RMCP table lower on the same page says the same: F is 1%."
+    },
+    "voltage": {
+     "value": "50V",
+     "evidence": [
+      {
+       "page": 2,
+       "quote": "50",
+       "row": "RMCP0402",
+       "col": "Working"
+      }
+     ]
+    },
+    "power": {
+     "value": "1/8W",
+     "evidence": [
+      {
+       "page": 2,
+       "quote": "0.125",
+       "row": "RMCP0402",
+       "col": "Power Rating"
+      }
+     ]
+    },
+    "array": {
+     "expect": "absent"
+    },
+    "size": {
+     "value": "1005",
+     "evidence": [
+      {
+       "page": 3,
+       "quote": "1.00 ± 0.10",
+       "row": "RMCP0402",
+       "col": "Body Length"
+      },
+      {
+       "page": 3,
+       "quote": "0.50 ± 0.05",
+       "row": "RMCP0402",
+       "col": "Body Width"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "datasheet": "stackpole_rcm-rmcp.pdf",
+   "manufacturer": "Stackpole",
+   "part_number": "RMCF0201JT2K00",
+   "fields": {
+    "type": {
+     "value": "FLM",
+     "evidence": [
+      {
+       "page": 14,
+       "quote": "General Purpose Thick Film",
+       "row": "RMCF"
+      }
+     ]
+    },
+    "resistance": {
+     "value": "2k",
+     "evidence": [
+      {
+       "page": 15,
+       "quote": "Four characters with the"
+      },
+      {
+       "page": 15,
+       "quote": "10.0 Kohm = 10K0"
+      }
+     ]
+    },
+    "tolerance": {
+     "value": "5%",
+     "evidence": [
+      {
+       "page": 15,
+       "quote": "5%",
+       "row": "J",
+       "col": "Tol"
+      }
+     ]
+    },
+    "voltage": {
+     "value": "25V",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "25",
+       "row": "RMCF0201",
+       "col": "Working"
+      }
+     ]
+    },
+    "power": {
+     "value": "1/20W",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "0.05",
+       "row": "RMCF0201",
+       "col": "Power Rating"
+      }
+     ]
+    },
+    "array": {
+     "expect": "absent"
+    },
+    "size": {
+     "value": "0603",
+     "evidence": [
+      {
+       "page": 3,
+       "quote": "0.60 ± 0.03",
+       "row": "RMCF0201",
+       "col": "Body Length"
+      },
+      {
+       "page": 3,
+       "quote": "0.30 ± 0.03",
+       "row": "RMCF0201",
+       "col": "Body Width"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "datasheet": "stackpole_ravf.pdf",
+   "manufacturer": "Stackpole",
+   "part_number": "RAVF324DFT7K50",
+   "fields": {
+    "type": {
+     "value": "FLM",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "Convex Termination Thick Film Chip Resistor Array"
+      }
+     ]
+    },
+    "resistance": {
+     "value": "7k5",
+     "evidence": [
+      {
+       "page": 6,
+       "quote": "Four characters with the"
+      },
+      {
+       "page": 6,
+       "quote": "10.2 Kohm = 10K2"
+      }
+     ]
+    },
+    "tolerance": {
+     "value": "1%",
+     "evidence": [
+      {
+       "page": 6,
+       "quote": "1%",
+       "row": "F",
+       "col": "Tol"
+      }
+     ]
+    },
+    "voltage": {
+     "value": "200V",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "200",
+       "row": "RAVF324D",
+       "col": "Working Voltage"
+      }
+     ]
+    },
+    "power": {
+     "value": "1/8W",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "0.125",
+       "row": "RAVF324D",
+       "col": "(per element)"
+      }
+     ]
+    },
+    "array": {
+     "value": "A-4",
+     "evidence": [
+      {
+       "page": 2,
+       "quote": "4 Resistors / 8 Terminations (D)"
+      }
+     ]
+    },
+    "size": {
+     "value": "SMT",
+     "evidence": [
+      {
+       "page": 2,
+       "quote": "5.10 ± 0.22",
+       "row": "RAVF324D",
+       "col": "Body Length"
+      },
+      {
+       "page": 2,
+       "quote": "3.10 ± 0.20",
+       "row": "RAVF324D",
+       "col": "Body Width"
+      }
+     ],
+     "why": "The whole package is 5.1 x 3.1 mm, which is no standard chip size."
+    }
+   }
+  },
+  {
+   "datasheet": "stackpole_ravf.pdf",
+   "manufacturer": "Stackpole",
+   "part_number": "RAVF102DFT240K",
+   "fields": {
+    "type": {
+     "value": "FLM",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "Convex Termination Thick Film Chip Resistor Array"
+      }
+     ]
+    },
+    "resistance": {
+     "value": "240k",
+     "evidence": [
+      {
+       "page": 6,
+       "quote": "Four characters with the"
+      },
+      {
+       "page": 6,
+       "quote": "10.2 Kohm = 10K2"
+      }
+     ]
+    },
+    "tolerance": {
+     "value": "1%",
+     "evidence": [
+      {
+       "page": 6,
+       "quote": "1%",
+       "row": "F",
+       "col": "Tol"
+      }
+     ]
+    },
+    "voltage": {
+     "value": "25V",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "25",
+       "row": "RAVF102D",
+       "col": "Working Voltage"
+      }
+     ]
+    },
+    "power": {
+     "value": "1/16W",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "0.063",
+       "row": "RAVF102D",
+       "col": "(per element)"
+      }
+     ]
+    },
+    "array": {
+     "value": "A-2",
+     "evidence": [
+      {
+       "page": 2,
+       "quote": "2 Resistors / 4 Terminations (D)"
+      }
+     ]
+    },
+    "size": {
+     "value": "SMT",
+     "evidence": [
+      {
+       "page": 2,
+       "quote": "1.00 ± 0.10",
+       "row": "RAVF102D",
+       "col": "Body Length"
+      },
+      {
+       "page": 2,
+       "quote": "1.00 ± 0.10",
+       "row": "RAVF102D",
+       "col": "Body Width"
+      }
+     ],
+     "why": "The whole package is 1.0 x 1.0 mm, which is no standard chip size."
+    }
+   }
+  },
+  {
+   "datasheet": "stackpole_ravf.pdf",
+   "manufacturer": "Stackpole",
+   "part_number": "RAVF328RJT680K",
+   "fields": {
+    "type": {
+     "value": "FLM",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "Convex Termination Thick Film Chip Resistor Array"
+      }
+     ]
+    },
+    "resistance": {
+     "value": "680k",
+     "evidence": [
+      {
+       "page": 6,
+       "quote": "Four characters with the"
+      },
+      {
+       "page": 6,
+       "quote": "10.2 Kohm = 10K2"
+      }
+     ]
+    },
+    "tolerance": {
+     "value": "5%",
+     "evidence": [
+      {
+       "page": 6,
+       "quote": "5%",
+       "row": "J",
+       "col": "Tol"
+      }
+     ]
+    },
+    "voltage": {
+     "value": "25V",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "25",
+       "row": "RAVF328R",
+       "col": "Working Voltage"
+      }
+     ]
+    },
+    "power": {
+     "value": "1/16W",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "0.063",
+       "row": "RAVF328R",
+       "col": "(per element)"
+      }
+     ]
+    },
+    "array": {
+     "value": "A-8",
+     "evidence": [
+      {
+       "page": 2,
+       "quote": "8 Resistors / 10 Terminations (N/R)"
+      }
+     ]
+    },
+    "size": {
+     "value": "3216",
+     "evidence": [
+      {
+       "page": 2,
+       "quote": "3.20 ± 0.15",
+       "row": "RAVF328R",
+       "col": "Body Length"
+      },
+      {
+       "page": 2,
+       "quote": "1.60 ± 0.15",
+       "row": "RAVF328R",
+       "col": "Body Width"
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

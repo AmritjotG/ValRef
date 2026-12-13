@@ -1,0 +1,10 @@
+# Listen on this computer only, and send no usage statistics.
+[server]
+address = "localhost"
+maxUploadSize = 50
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"

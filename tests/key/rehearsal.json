@@ -1,0 +1,1504 @@
+{
+ "status": "Written by Claude 2026-12-13 before the reader was run on these sheets. Not checked by the owner yet.",
+ "parts": [
+  {
+   "datasheet": "panasonic_erj.pdf",
+   "manufacturer": "Panasonic",
+   "part_number": "ERJ3GEYJ102V",
+   "fields": {
+    "type": {
+     "value": "FLM",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "Thick Film Chip Resistors"
+      }
+     ]
+    },
+    "resistance": {
+     "value": "1k",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "The first two digits are"
+      }
+     ]
+    },
+    "tolerance": {
+     "value": "5%",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "±5",
+       "row": "J"
+      }
+     ]
+    },
+    "voltage": {
+     "value": "75V",
+     "evidence": [
+      {
+       "page": 2,
+       "quote": "75",
+       "row": "ERJ3G",
+       "col": "Limiting"
+      }
+     ]
+    },
+    "power": {
+     "value": "1/10W",
+     "evidence": [
+      {
+       "page": 2,
+       "quote": "0.1",
+       "row": "ERJ3G",
+       "col": "Rated power*1"
+      }
+     ]
+    },
+    "array": {
+     "expect": "absent"
+    },
+    "size": {
+     "value": "1608",
+     "evidence": [
+      {
+       "page": 3,
+       "quote": "1.60±0.15",
+       "row": "ERJ3G",
+       "col": "L"
+      },
+      {
+       "page": 3,
+       "quote": "0.80+0.15/-0.05",
+       "row": "ERJ3G",
+       "col": "W"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "datasheet": "panasonic_erj.pdf",
+   "manufacturer": "Panasonic",
+   "part_number": "ERJ2GEJ222X",
+   "fields": {
+    "type": {
+     "value": "FLM",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "Thick Film Chip Resistors"
+      }
+     ]
+    },
+    "resistance": {
+     "value": "2k2",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "The first two digits are"
+      }
+     ]
+    },
+    "tolerance": {
+     "value": "5%",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "±5",
+       "row": "J"
+      }
+     ]
+    },
+    "voltage": {
+     "value": "50V",
+     "evidence": [
+      {
+       "page": 2,
+       "quote": "50",
+       "row": "ERJ2G",
+       "col": "Limiting"
+      }
+     ]
+    },
+    "power": {
+     "value": "1/10W",
+     "evidence": [
+      {
+       "page": 2,
+       "quote": "0.1",
+       "row": "ERJ2G",
+       "col": "Rated power*1"
+      }
+     ]
+    },
+    "array": {
+     "expect": "absent"
+    },
+    "size": {
+     "value": "1005",
+     "evidence": [
+      {
+       "page": 3,
+       "quote": "1.00±0.05",
+       "row": "ERJ2G",
+       "col": "L"
+      },
+      {
+       "page": 3,
+       "quote": "0.50±0.05",
+       "row": "ERJ2G",
+       "col": "W"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "datasheet": "panasonic_erj.pdf",
+   "manufacturer": "Panasonic",
+   "part_number": "ERJ1TYJ4R7U",
+   "fields": {
+    "type": {
+     "value": "FLM",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "Thick Film Chip Resistors"
+      }
+     ]
+    },
+    "resistance": {
+     "value": "4R7",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "4R7 : 4.7 Ω"
+      }
+     ]
+    },
+    "tolerance": {
+     "value": "5%",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "±5",
+       "row": "J"
+      }
+     ]
+    },
+    "voltage": {
+     "value": "200V",
+     "evidence": [
+      {
+       "page": 2,
+       "quote": "200",
+       "row": "ERJ1T",
+       "col": "Limiting"
+      }
+     ]
+    },
+    "power": {
+     "value": "1W",
+     "evidence": [
+      {
+       "page": 2,
+       "quote": "1",
+       "row": "ERJ1T",
+       "col": "Rated power*1"
+      }
+     ]
+    },
+    "array": {
+     "expect": "absent"
+    },
+    "size": {
+     "value": "6332",
+     "evidence": [
+      {
+       "page": 3,
+       "quote": "6.40±0.20",
+       "row": "ERJ1T",
+       "col": "L"
+      },
+      {
+       "page": 3,
+       "quote": "3.20±0.20",
+       "row": "ERJ1T",
+       "col": "W"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "datasheet": "panasonic_erj.pdf",
+   "manufacturer": "Panasonic",
+   "part_number": "ERJ6GEY0R00V",
+   "fields": {
+    "type": {
+     "value": "FLM",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "Thick Film Chip Resistors"
+      }
+     ]
+    },
+    "resistance": {
+     "value": "0R",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "expressed by R00."
+      }
+     ]
+    },
+    "tolerance": {
+     "expect": "absent"
+    },
+    "voltage": {
+     "expect": "absent"
+    },
+    "power": {
+     "expect": "absent"
+    },
+    "array": {
+     "expect": "absent"
+    },
+    "size": {
+     "value": "2012",
+     "evidence": [
+      {
+       "page": 3,
+       "quote": "2.00±0.20",
+       "row": "ERJ6G",
+       "col": "L"
+      },
+      {
+       "page": 3,
+       "quote": "1.25±0.10",
+       "row": "ERJ6G",
+       "col": "W"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "datasheet": "panasonic_exb.pdf",
+   "manufacturer": "Panasonic",
+   "part_number": "EXBV8V472JV",
+   "fields": {
+    "type": {
+     "value": "FLM",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "Thick film"
+      }
+     ]
+    },
+    "resistance": {
+     "value": "4k7",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "The first two digits are significant figures of"
+      }
+     ]
+    },
+    "tolerance": {
+     "value": "5%",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "±5",
+       "row": "J"
+      }
+     ]
+    },
+    "voltage": {
+     "value": "50V",
+     "evidence": [
+      {
+       "page": 2,
+       "quote": "50",
+       "row": "EXBV8V",
+       "col": "Limiting"
+      }
+     ]
+    },
+    "power": {
+     "value": "1/16W",
+     "evidence": [
+      {
+       "page": 2,
+       "quote": "0.063",
+       "row": "EXBV8V",
+       "col": "(W/element)"
+      }
+     ]
+    },
+    "array": {
+     "value": "A-4",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "4 resistors in 3.2 mm × 1.6 mm size"
+      }
+     ]
+    },
+    "size": {
+     "value": "3216",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "4 resistors in 3.2 mm × 1.6 mm size"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "datasheet": "panasonic_exb.pdf",
+   "manufacturer": "Panasonic",
+   "part_number": "EXB28V103JX",
+   "fields": {
+    "type": {
+     "value": "FLM",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "Thick film"
+      }
+     ]
+    },
+    "resistance": {
+     "value": "10k",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "The first two digits are significant figures of"
+      }
+     ]
+    },
+    "tolerance": {
+     "value": "5%",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "±5",
+       "row": "J"
+      }
+     ]
+    },
+    "voltage": {
+     "value": "50V",
+     "evidence": [
+      {
+       "page": 2,
+       "quote": "50",
+       "row": "EXB28V",
+       "col": "Limiting"
+      }
+     ]
+    },
+    "power": {
+     "value": "1/16W",
+     "evidence": [
+      {
+       "page": 2,
+       "quote": "0.063",
+       "row": "EXB28V",
+       "col": "(W/element)"
+      }
+     ]
+    },
+    "array": {
+     "value": "A-4",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "4 resistors in 2.0 mm × 1.0 mm size"
+      }
+     ]
+    },
+    "size": {
+     "value": "SMT",
+     "evidence": [
+      {
+       "page": 3,
+       "quote": "2.00±0.10",
+       "row": "EXB28V",
+       "col": "L"
+      },
+      {
+       "page": 3,
+       "quote": "1.00±0.10",
+       "row": "EXB28V",
+       "col": "W"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "datasheet": "panasonic_exb.pdf",
+   "manufacturer": "Panasonic",
+   "part_number": "EXB2HV220JV",
+   "fields": {
+    "type": {
+     "value": "FLM",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "Thick film"
+      }
+     ]
+    },
+    "resistance": {
+     "value": "22R",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "The first two digits are significant figures of"
+      }
+     ]
+    },
+    "tolerance": {
+     "value": "5%",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "±5",
+       "row": "J"
+      }
+     ]
+    },
+    "voltage": {
+     "value": "25V",
+     "evidence": [
+      {
+       "page": 2,
+       "quote": "25",
+       "row": "EXB2HV",
+       "col": "Limiting"
+      }
+     ]
+    },
+    "power": {
+     "value": "1/16W",
+     "evidence": [
+      {
+       "page": 2,
+       "quote": "0.063",
+       "row": "EXB2HV",
+       "col": "(W/element)"
+      }
+     ],
+     "why": "Per element. The 0.25 W is for the package."
+    },
+    "array": {
+     "value": "A-8",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "8 resistors in 3.8 mm × 1.6 mm size"
+      }
+     ]
+    },
+    "size": {
+     "value": "SMT",
+     "evidence": [
+      {
+       "page": 3,
+       "quote": "3.80±0.10",
+       "row": "EXB2HV",
+       "col": "L"
+      },
+      {
+       "page": 3,
+       "quote": "1.60±0.10",
+       "row": "EXB2HV",
+       "col": "W"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "datasheet": "panasonic_exb.pdf",
+   "manufacturer": "Panasonic",
+   "part_number": "EXB34VR00JV",
+   "fields": {
+    "type": {
+     "value": "FLM",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "Thick film"
+      }
+     ]
+    },
+    "resistance": {
+     "value": "0R",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "expressed by R00."
+      }
+     ]
+    },
+    "tolerance": {
+     "expect": "absent"
+    },
+    "voltage": {
+     "expect": "absent"
+    },
+    "power": {
+     "expect": "absent"
+    },
+    "array": {
+     "value": "A-2",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "2 resistors in 1.6 mm × 1.6 mm size"
+      }
+     ]
+    },
+    "size": {
+     "value": "SMT",
+     "evidence": [
+      {
+       "page": 3,
+       "quote": "1.60±0.20",
+       "row": "EXB34V",
+       "col": "L"
+      },
+      {
+       "page": 3,
+       "quote": "1.60±0.15",
+       "row": "EXB34V",
+       "col": "W"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "datasheet": "everohms_cr.pdf",
+   "manufacturer": "Everohms",
+   "part_number": "CR0603F10K0P05Z",
+   "fields": {
+    "type": {
+     "value": "FLM",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "Thick Film Chip Resistor"
+      }
+     ]
+    },
+    "resistance": {
+     "value": "10k",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "1K=1K00"
+      }
+     ]
+    },
+    "tolerance": {
+     "value": "1%",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "F：±1%"
+      }
+     ]
+    },
+    "voltage": {
+     "value": "75V",
+     "evidence": [
+      {
+       "page": 2,
+       "quote": "75V",
+       "row": "CR0603",
+       "col": "Max Working"
+      }
+     ]
+    },
+    "power": {
+     "value": "1/10W",
+     "evidence": [
+      {
+       "page": 2,
+       "quote": "0.1 W",
+       "row": "CR0603",
+       "col": "Rated Power"
+      }
+     ]
+    },
+    "array": {
+     "expect": "absent"
+    },
+    "size": {
+     "value": "1608",
+     "evidence": [
+      {
+       "page": 4,
+       "quote": "1.60 ± 0.10",
+       "row": "CR0603",
+       "col": "L"
+      },
+      {
+       "page": 4,
+       "quote": "0.80 ± 0.10",
+       "row": "CR0603",
+       "col": "W"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "datasheet": "everohms_cr.pdf",
+   "manufacturer": "Everohms",
+   "part_number": "CR1206J4R70P05Z",
+   "fields": {
+    "type": {
+     "value": "FLM",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "Thick Film Chip Resistor"
+      }
+     ]
+    },
+    "resistance": {
+     "value": "4R7",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "1R=1R00"
+      }
+     ]
+    },
+    "tolerance": {
+     "value": "5%",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "J：±5%"
+      }
+     ]
+    },
+    "voltage": {
+     "value": "200V",
+     "evidence": [
+      {
+       "page": 2,
+       "quote": "200V",
+       "col": "Max Working",
+       "note": "one cell spans the rows CR1206 to CR2512"
+      }
+     ]
+    },
+    "power": {
+     "value": "1/4W",
+     "evidence": [
+      {
+       "page": 2,
+       "quote": "0.25 W",
+       "row": "CR1206",
+       "col": "Rated Power"
+      }
+     ]
+    },
+    "array": {
+     "expect": "absent"
+    },
+    "size": {
+     "value": "3216",
+     "evidence": [
+      {
+       "page": 4,
+       "quote": "3.05 ± 0.10",
+       "row": "CR1206",
+       "col": "L"
+      },
+      {
+       "page": 4,
+       "quote": "1.60 ± 0.10",
+       "row": "CR1206",
+       "col": "W"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "datasheet": "everohms_cr.pdf",
+   "manufacturer": "Everohms",
+   "part_number": "CR2512J10R0E04Z",
+   "fields": {
+    "type": {
+     "value": "FLM",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "Thick Film Chip Resistor"
+      }
+     ]
+    },
+    "resistance": {
+     "value": "10R",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "10R=10R0"
+      }
+     ]
+    },
+    "tolerance": {
+     "value": "5%",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "J：±5%"
+      }
+     ]
+    },
+    "voltage": {
+     "value": "200V",
+     "evidence": [
+      {
+       "page": 2,
+       "quote": "200V",
+       "col": "Max Working",
+       "note": "one cell spans the rows CR1206 to CR2512"
+      }
+     ]
+    },
+    "power": {
+     "value": "1W",
+     "evidence": [
+      {
+       "page": 2,
+       "quote": "1 W",
+       "row": "CR2512",
+       "col": "Rated Power"
+      }
+     ]
+    },
+    "array": {
+     "expect": "absent"
+    },
+    "size": {
+     "value": "6332",
+     "evidence": [
+      {
+       "page": 4,
+       "quote": "6.30 ± 0.20",
+       "row": "CR2512",
+       "col": "L"
+      },
+      {
+       "page": 4,
+       "quote": "3.20 ± 0.15",
+       "row": "CR2512",
+       "col": "W"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "datasheet": "everohms_cr.pdf",
+   "manufacturer": "Everohms",
+   "part_number": "CR0603JR100P05Z",
+   "fields": {
+    "type": {
+     "value": "FLM",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "Thick Film Chip Resistor"
+      }
+     ]
+    },
+    "resistance": {
+     "value": "0R1",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "100mR=R100"
+      }
+     ]
+    },
+    "tolerance": {
+     "value": "5%",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "J：±5%"
+      }
+     ]
+    },
+    "voltage": {
+     "value": null,
+     "expect": "flag",
+     "why": "The low ohm table gives a rated voltage range, 0.03~0.31V, and no maximum working voltage. The 75V is in the table for 1 ohm and above.",
+     "evidence": []
+    },
+    "power": {
+     "value": "1/10W",
+     "evidence": [
+      {
+       "page": 3,
+       "quote": "0.1 W",
+       "row": "CR0603",
+       "col": "Rated Power"
+      }
+     ]
+    },
+    "array": {
+     "expect": "absent"
+    },
+    "size": {
+     "value": "1608",
+     "evidence": [
+      {
+       "page": 4,
+       "quote": "1.60 ± 0.10",
+       "row": "CR0603",
+       "col": "L"
+      },
+      {
+       "page": 4,
+       "quote": "0.80 ± 0.10",
+       "row": "CR0603",
+       "col": "W"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "datasheet": "te_crg.pdf",
+   "manufacturer": "TE Connectivity",
+   "part_number": "CRG0603F10K",
+   "fields": {
+    "type": {
+     "value": "FLM",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "THICK FILM CHIP RESISTORS"
+      }
+     ]
+    },
+    "resistance": {
+     "value": "10k",
+     "evidence": [
+      {
+       "page": 8,
+       "quote": "1K ohm (1000Ω)"
+      }
+     ]
+    },
+    "tolerance": {
+     "value": "1%",
+     "evidence": [
+      {
+       "page": 8,
+       "quote": "F - ±1%"
+      }
+     ]
+    },
+    "voltage": {
+     "value": "75V",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "75V",
+       "row": "Max Working Voltage",
+       "col": "0603"
+      }
+     ]
+    },
+    "power": {
+     "value": "1/10W",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "0.1",
+       "row": "Power rating (W)",
+       "col": "0603"
+      }
+     ]
+    },
+    "array": {
+     "expect": "absent"
+    },
+    "size": {
+     "value": "1608",
+     "evidence": [
+      {
+       "page": 2,
+       "quote": "1.60±0.10",
+       "row": "0603",
+       "col": "L"
+      },
+      {
+       "page": 2,
+       "quote": "0.80+0.15",
+       "row": "0603",
+       "col": "W"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "datasheet": "te_crg.pdf",
+   "manufacturer": "TE Connectivity",
+   "part_number": "CRG1206F4K7",
+   "fields": {
+    "type": {
+     "value": "FLM",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "THICK FILM CHIP RESISTORS"
+      }
+     ]
+    },
+    "resistance": {
+     "value": "4k7",
+     "evidence": [
+      {
+       "page": 8,
+       "quote": "1K0"
+      }
+     ]
+    },
+    "tolerance": {
+     "value": "1%",
+     "evidence": [
+      {
+       "page": 8,
+       "quote": "F - ±1%"
+      }
+     ]
+    },
+    "voltage": {
+     "value": "200V",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "200V",
+       "row": "Max Working Voltage",
+       "col": "1206"
+      }
+     ]
+    },
+    "power": {
+     "value": "1/4W",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "0.25",
+       "row": "Power rating (W)",
+       "col": "1206"
+      }
+     ]
+    },
+    "array": {
+     "expect": "absent"
+    },
+    "size": {
+     "value": "3216",
+     "evidence": [
+      {
+       "page": 2,
+       "quote": "3.10±0.15",
+       "row": "1206",
+       "col": "L"
+      },
+      {
+       "page": 2,
+       "quote": "1.55+0.15",
+       "row": "1206",
+       "col": "W"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "datasheet": "te_crg.pdf",
+   "manufacturer": "TE Connectivity",
+   "part_number": "CRG2010F100R",
+   "fields": {
+    "type": {
+     "value": "FLM",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "THICK FILM CHIP RESISTORS"
+      }
+     ]
+    },
+    "resistance": {
+     "value": "100R",
+     "evidence": [
+      {
+       "page": 8,
+       "quote": "1R0"
+      }
+     ]
+    },
+    "tolerance": {
+     "value": "1%",
+     "evidence": [
+      {
+       "page": 8,
+       "quote": "F - ±1%"
+      }
+     ]
+    },
+    "voltage": {
+     "value": "200V",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "200V",
+       "row": "Max Working Voltage",
+       "col": "2010"
+      }
+     ]
+    },
+    "power": {
+     "value": "3/4W",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "0.75W",
+       "row": "Power rating (W)",
+       "col": "2010"
+      }
+     ]
+    },
+    "array": {
+     "expect": "absent"
+    },
+    "size": {
+     "value": "5025",
+     "evidence": [
+      {
+       "page": 2,
+       "quote": "5.00±0.10",
+       "row": "2010",
+       "col": "L"
+      },
+      {
+       "page": 2,
+       "quote": "2.50±0.15",
+       "row": "2010",
+       "col": "W"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "datasheet": "te_crg.pdf",
+   "manufacturer": "TE Connectivity",
+   "part_number": "CRG0402F1M0",
+   "fields": {
+    "type": {
+     "value": "FLM",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "THICK FILM CHIP RESISTORS"
+      }
+     ]
+    },
+    "resistance": {
+     "value": "1M",
+     "evidence": [
+      {
+       "page": 8,
+       "quote": "1M0"
+      }
+     ]
+    },
+    "tolerance": {
+     "value": "1%",
+     "evidence": [
+      {
+       "page": 8,
+       "quote": "F - ±1%"
+      }
+     ]
+    },
+    "voltage": {
+     "value": "50V",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "50V",
+       "row": "Max Working Voltage",
+       "col": "0402"
+      }
+     ]
+    },
+    "power": {
+     "value": "1/16W",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "0.0625",
+       "row": "Power rating (W)",
+       "col": "0402"
+      }
+     ]
+    },
+    "array": {
+     "expect": "absent"
+    },
+    "size": {
+     "value": "1005",
+     "evidence": [
+      {
+       "page": 2,
+       "quote": "1.00±0.10",
+       "row": "0402",
+       "col": "L"
+      },
+      {
+       "page": 2,
+       "quote": "0.50±0.05",
+       "row": "0402",
+       "col": "W"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "datasheet": "te_cpf.pdf",
+   "manufacturer": "TE Connectivity",
+   "part_number": "CPF0603B10KE1",
+   "fields": {
+    "type": {
+     "value": "FLM",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "THIN FILM PRECISION RESISTORS"
+      }
+     ]
+    },
+    "resistance": {
+     "value": "10k",
+     "evidence": [
+      {
+       "page": 11,
+       "quote": "10K ohm (10000Ω)"
+      }
+     ]
+    },
+    "tolerance": {
+     "value": "0.1%",
+     "evidence": [
+      {
+       "page": 11,
+       "quote": "±0.1%",
+       "row": "B"
+      }
+     ]
+    },
+    "voltage": {
+     "value": "50V",
+     "evidence": [
+      {
+       "page": 2,
+       "quote": "50 V",
+       "row": "Operating Voltage (Max)",
+       "col": "0603"
+      }
+     ]
+    },
+    "power": {
+     "value": "1/16W",
+     "evidence": [
+      {
+       "page": 2,
+       "quote": "0.063 W",
+       "row": "Rated Power @ 70 °C",
+       "col": "0603"
+      }
+     ]
+    },
+    "array": {
+     "expect": "absent"
+    },
+    "size": {
+     "value": "1608",
+     "evidence": [
+      {
+       "page": 6,
+       "quote": "1.55 ±0.10",
+       "row": "0603",
+       "col": "L (mm)"
+      },
+      {
+       "page": 6,
+       "quote": "0.80 ±0.10",
+       "row": "0603",
+       "col": "W (mm)"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "datasheet": "te_cpf.pdf",
+   "manufacturer": "TE Connectivity",
+   "part_number": "CPF0805D4K99C",
+   "fields": {
+    "type": {
+     "value": "FLM",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "THIN FILM PRECISION RESISTORS"
+      }
+     ]
+    },
+    "resistance": {
+     "value": "4k99",
+     "evidence": [
+      {
+       "page": 11,
+       "quote": "1K ohm"
+      }
+     ]
+    },
+    "tolerance": {
+     "value": "0.5%",
+     "evidence": [
+      {
+       "page": 11,
+       "quote": "±0.5%",
+       "row": "D"
+      }
+     ]
+    },
+    "voltage": {
+     "value": "100V",
+     "evidence": [
+      {
+       "page": 2,
+       "quote": "100 V",
+       "row": "Operating Voltage (Max)",
+       "col": "0805"
+      }
+     ]
+    },
+    "power": {
+     "value": "1/10W",
+     "evidence": [
+      {
+       "page": 2,
+       "quote": "0.1 W",
+       "row": "Rated Power @ 70 °C",
+       "col": "0805"
+      }
+     ]
+    },
+    "array": {
+     "expect": "absent"
+    },
+    "size": {
+     "value": "2012",
+     "evidence": [
+      {
+       "page": 6,
+       "quote": "2.00 ±0.15",
+       "row": "0805",
+       "col": "L (mm)"
+      },
+      {
+       "page": 6,
+       "quote": "1.25 ±0.15",
+       "row": "0805",
+       "col": "W (mm)"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "datasheet": "te_cpf.pdf",
+   "manufacturer": "TE Connectivity",
+   "part_number": "CPF0402F49R9E",
+   "fields": {
+    "type": {
+     "value": "FLM",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "THIN FILM PRECISION RESISTORS"
+      }
+     ]
+    },
+    "resistance": {
+     "value": "49R9",
+     "evidence": [
+      {
+       "page": 11,
+       "quote": "100 ohm (100Ω)"
+      }
+     ]
+    },
+    "tolerance": {
+     "value": "1%",
+     "evidence": [
+      {
+       "page": 11,
+       "quote": "±1%",
+       "row": "F"
+      }
+     ]
+    },
+    "voltage": {
+     "value": "50V",
+     "evidence": [
+      {
+       "page": 2,
+       "quote": "50 V",
+       "row": "Operating Voltage (Max)",
+       "col": "0402"
+      }
+     ]
+    },
+    "power": {
+     "value": "1/16W",
+     "evidence": [
+      {
+       "page": 2,
+       "quote": "0.063 W",
+       "row": "Rated Power @ 70 °C",
+       "col": "0402"
+      }
+     ]
+    },
+    "array": {
+     "expect": "absent"
+    },
+    "size": {
+     "value": "1005",
+     "evidence": [
+      {
+       "page": 6,
+       "quote": "1.00 ±0.05",
+       "row": "0402",
+       "col": "L (mm)"
+      },
+      {
+       "page": 6,
+       "quote": "0.50 ±0.05",
+       "row": "0402",
+       "col": "W (mm)"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "datasheet": "te_cpf.pdf",
+   "manufacturer": "TE Connectivity",
+   "part_number": "CPF1206A100RD",
+   "fields": {
+    "type": {
+     "value": "FLM",
+     "evidence": [
+      {
+       "page": 1,
+       "quote": "THIN FILM PRECISION RESISTORS"
+      }
+     ]
+    },
+    "resistance": {
+     "value": "100R",
+     "evidence": [
+      {
+       "page": 11,
+       "quote": "100 ohm (100Ω)"
+      }
+     ]
+    },
+    "tolerance": {
+     "value": "0.05%",
+     "evidence": [
+      {
+       "page": 11,
+       "quote": "±0.05%",
+       "row": "A"
+      }
+     ],
+     "why": "The last letter, D, is the temperature coefficient (15 ppm), not 0.5%."
+    },
+    "voltage": {
+     "value": "150V",
+     "evidence": [
+      {
+       "page": 3,
+       "quote": "150 V",
+       "row": "Operating Voltage (Max)",
+       "col": "1206"
+      }
+     ]
+    },
+    "power": {
+     "value": "1/8W",
+     "evidence": [
+      {
+       "page": 3,
+       "quote": "0.125 W",
+       "row": "Rated Power @ 70 °C",
+       "col": "1206"
+      }
+     ]
+    },
+    "array": {
+     "expect": "absent"
+    },
+    "size": {
+     "value": "3216",
+     "evidence": [
+      {
+       "page": 6,
+       "quote": "3.05 ±0.15",
+       "row": "1206",
+       "col": "L (mm)"
+      },
+      {
+       "page": 6,
+       "quote": "1.55 ±0.15",
+       "row": "1206",
+       "col": "W (mm)"
+      }
+     ]
+    }
+   }
+  }
+ ]
+}
